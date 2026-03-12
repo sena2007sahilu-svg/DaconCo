@@ -1,0 +1,974 @@
+<!doctype html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang="en"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+
+<!-- projects.html  29 Nov 2019 03:33:45 GMT -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Daniel Alemayehu General Construction">
+<meta name="author" content="AlexaTheme">
+<title>Daniel Alemayehu General Construction - Our Services</title>
+<link rel="shortcut icon" type="image/x-icon" href="danilogo.png">
+
+<!-- Font Awesome for language switcher icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<link rel="stylesheet" href="css/fontawesome.min.css">
+<link rel="stylesheet" href="css/themify-icons.css">
+<link rel="stylesheet" href="css/elegant-line-icons.css">
+<link rel="stylesheet" href="css/elegant-font-icons.css">
+<link rel="stylesheet" href="css/flaticon.css">
+<link rel="stylesheet" href="css/animate.min.css">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/slick.css">
+<link rel="stylesheet" href="css/slider.css">
+<link rel="stylesheet" href="css/odometer.min.css">
+<link rel="stylesheet" href="css/venobox/venobox.css">
+<link rel="stylesheet" href="css/owl.carousel.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script src="js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
+
+<style>
+    /* SIMPLE LANGUAGE SWITCHER - SAME AS INDEX.HTML */
+    .language-switcher {
+        position: fixed;
+        top: 120px;
+        right: 20px;
+        z-index: 99999;
+        background: #3498db;
+        border-radius: 5px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    }
+    
+    .language-switcher button {
+        background: #3498db;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        cursor: pointer;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        border-radius: 5px;
+        width: 100%;
+    }
+    
+    .language-switcher button:hover {
+        background: #2980b9;
+    }
+    
+    .language-options {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        border-radius: 0 0 5px 5px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        display: none;
+    }
+    
+    .language-options.show {
+        display: block;
+    }
+    
+    .language-option {
+        padding: 10px 15px;
+        cursor: pointer;
+        color: #333;
+        border-bottom: 1px solid #eee;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    
+    .language-option:last-child {
+        border-bottom: none;
+    }
+    
+    .language-option:hover {
+        background: #f5f5f5;
+    }
+    
+    .language-option i {
+        width: 20px;
+        text-align: center;
+    }
+    
+    /* Mobile responsive */
+    @media (max-width: 768px) {
+        .language-switcher {
+            top: 100px;
+            right: 10px;
+        }
+    }
+    
+    /* Make sure text is visible when translated */
+    [data-translate] {
+        transition: all 0.3s ease;
+    }
+
+    /* Enhanced Services Page Styles - KEEP YOUR EXISTING STYLES */
+    .services-hero {
+        background: linear-gradient(rgba(44, 62, 80, 0.9), rgba(52, 152, 219, 0.9)), url('img/construction-bg.jpg');
+        background-size: cover;
+        background-position: center;
+        color: white;
+        padding: 100px 0;
+        text-align: center;
+        margin-bottom: 60px;
+    }
+    
+    .services-hero h1 {
+        font-size: 48px;
+        font-weight: 700;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+    
+    .services-hero p {
+        font-size: 20px;
+        max-width: 700px;
+        margin: 0 auto;
+        opacity: 0.9;
+    }
+    
+    /* Service Cards */
+    .service-card {
+        background: white;
+        border-radius: 10px;
+        padding: 30px;
+        margin-bottom: 30px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        transition: all 0.4s ease;
+        border: 1px solid #eef5ff;
+        height: 100%;
+    }
+    
+    .service-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(52, 152, 219, 0.2);
+        border-color: #3498db;
+    }
+    
+    .service-icon {
+        width: 80px;
+        height: 80px;
+        background: linear-gradient(135deg, #3498db, #2c3e50);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 25px;
+        color: white;
+        font-size: 32px;
+        transition: all 0.3s ease;
+    }
+    
+    .service-card:hover .service-icon {
+        transform: rotate(15deg) scale(1.1);
+    }
+    
+    .service-title {
+        font-size: 22px;
+        color: #2c3e50;
+        margin-bottom: 15px;
+        font-weight: 600;
+        text-align: center;
+    }
+    
+    .service-description {
+        color: #666;
+        line-height: 1.6;
+        text-align: center;
+        font-size: 15px;
+    }
+    
+    /* Category Sections */
+    .category-section {
+        margin-bottom: 60px;
+    }
+    
+    .category-title {
+        font-size: 32px;
+        color: #2c3e50;
+        margin-bottom: 40px;
+        padding-bottom: 15px;
+        border-bottom: 3px solid #3498db;
+        display: inline-block;
+        font-weight: 700;
+    }
+    
+    /* Process Steps */
+    .process-steps {
+        background: #f8f9fa;
+        padding: 60px 0;
+        margin: 60px 0;
+        border-radius: 15px;
+    }
+    
+    .step-item {
+        text-align: center;
+        padding: 20px;
+        position: relative;
+    }
+    
+    .step-number {
+        width: 60px;
+        height: 60px;
+        background: #3498db;
+        color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        font-weight: 700;
+        margin: 0 auto 20px;
+        position: relative;
+        z-index: 1;
+    }
+    
+    .step-title {
+        font-size: 20px;
+        color: #2c3e50;
+        margin-bottom: 10px;
+        font-weight: 600;
+    }
+    
+    .step-description {
+        color: #666;
+        font-size: 14px;
+    }
+    
+    /* CTA Section */
+    .cta-section {
+        background: linear-gradient(135deg, #2c3e50, #3498db);
+        color: white;
+        padding: 80px 0;
+        text-align: center;
+        border-radius: 15px;
+        margin: 60px 0;
+    }
+    
+    .cta-title {
+        font-size: 36px;
+        margin-bottom: 20px;
+        font-weight: 700;
+    }
+    
+    .cta-button {
+        display: inline-block;
+        background: white;
+        color: #3498db;
+        padding: 15px 40px;
+        border-radius: 30px;
+        font-size: 18px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        margin-top: 20px;
+        border: 2px solid white;
+    }
+    
+    .cta-button:hover {
+        background: transparent;
+        color: white;
+        transform: translateY(-5px);
+    }
+    
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .services-hero {
+            padding: 60px 0;
+        }
+        
+        .services-hero h1 {
+            font-size: 32px;
+        }
+        
+        .services-hero p {
+            font-size: 16px;
+        }
+        
+        .category-title {
+            font-size: 24px;
+        }
+        
+        .service-card {
+            padding: 20px;
+        }
+    }
+</style>
+</head>
+<body>
+<!--[if lt IE 8]>
+<p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
+<![endif]-->
+
+<div class="site-preloader-wrap">
+<div class="spinner"></div>
+</div>
+
+<!-- SIMPLE LANGUAGE SWITCHER - SAME AS INDEX.HTML -->
+<div class="language-switcher" id="languageSwitcher">
+    <button id="langToggle">
+        <i class="fas fa-globe"></i>
+        <span id="currentLang">English</span>
+        <i class="fas fa-chevron-down" id="langArrow"></i>
+    </button>
+    <div class="language-options" id="langOptions">
+        <div class="language-option" data-lang="en">
+            <i class="fas fa-flag-usa"></i>
+            English
+        </div>
+        <div class="language-option" data-lang="am">
+            <i class="fas fa-flag"></i>
+            አማርኛ
+        </div>
+        <div class="language-option" data-lang="om">
+            <i class="fas fa-flag"></i>
+            Afan Oromo
+        </div>
+    </div>
+</div>
+
+<header class="header">
+<div class="primary-header">
+<div class="container">
+<div class="primary-header-inner">
+<div class="header-logo">
+<a href="#"><img src="img/danilogo.png" alt="dani"></a>
+</div>
+<div class="header-menu-wrap">
+<ul class="dl-menu">
+<li><a href="index.html" data-translate="home">Home</a></li>
+<li><a href="about-us.html" data-translate="about">About</a></li>
+<li><a href="projectss.html" data-translate="services">Services</a></li>
+<li><a href="#" data-translate="pages">Pages</a>
+<ul>
+<li><a href="projects.html" data-translate="projects">Our Projects</a></li>
+<li><a href="project-single.html" data-translate="project-details">Project Details</a></li>
+<li><a href="team.html" data-translate="team">Our Team</a></li>
+<li><a href="index-1.html" data-translate="reviews">Client Review</a></li>
+</ul>
+</li>
+<li><a href="cont.html" data-translate="contact">Contact</a></li>
+</ul>
+</div>
+
+<div class="mobile-menu-icon">
+<div class="burger-menu">
+<div class="line-menu line-half first-line"></div>
+<div class="line-menu"></div>
+<div class="line-menu line-half last-line"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+
+<section class="page-header padding">
+<div class="container">
+<div class="page-content text-center">
+<h2 data-translate="page-title">Our Services</h2>
+<p data-translate="page-subtitle">Daniel Alemayehu General Construction - Comprehensive Construction Solutions</p>
+</div>
+</div>
+</section>
+
+<section class="projects-section padding">
+<div class="container">
+    
+    <!-- Intro Section -->
+    <div class="row mb-5">
+        <div class="col-lg-12">
+            <div class="services-intro text-center">
+                <h3 data-translate="intro-title">Complete Construction Services</h3>
+                <p data-translate="intro-text">At Daniel Alemayehu General Construction, we provide comprehensive construction services from design to completion. Our team of experts ensures quality workmanship, timely delivery, and customer satisfaction in every project.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Construction Services -->
+    <div class="category-section">
+        <h2 class="category-title" data-translate="category1">Construction Services</h2>
+        <div class="row">
+            <div class="col-lg-4 col-md-6">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="service1">Residential Building</h3>
+                    <p class="service-description" data-translate="service1-desc">Complete construction of residential buildings including apartments, villas, and family homes.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-city"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="service2">Commercial Building</h3>
+                    <p class="service-description" data-translate="service2-desc">Office buildings, shopping malls, hotels, and other commercial structures.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="service3">Institutional Building</h3>
+                    <p class="service-description" data-translate="service3-desc">Schools, hospitals,  and government buildings.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="service4">Industrial Construction</h3>
+                    <p class="service-description" data-translate="service4-desc">Factories, warehouses, and industrial facilities.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-road"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="service5">Infrastructure</h3>
+                    <p class="service-description" data-translate="service5-desc"> bridges, and public infrastructure projects.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Specialized Services -->
+    <div class="category-section">
+        <h2 class="category-title" data-translate="category2">Specialized Services</h2>
+        <div class="row">
+            <div class="col-lg-3 col-md-6">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-vector-square"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="special1">Aluminium Work</h3>
+                    <p class="service-description" data-translate="special1-desc">Windows, doors, curtain walls installation.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="special2">Wood Work</h3>
+                    <p class="service-description" data-translate="special2-desc">Custom woodwork and interior carpentry.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="special3">Electrical</h3>
+                    <p class="service-description" data-translate="special3-desc">Complete electrical  systems.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-faucet"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="special4">Plumbing</h3>
+                    <p class="service-description" data-translate="special4-desc">Water supply and drainage systems.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-roller"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="special5">Painting</h3>
+                    <p class="service-description" data-translate="special5-desc">Interior and exterior painting works.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tile"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="special6">Tiling</h3>
+                    <p class="service-description" data-translate="special6-desc">Floor and wall tiling installation.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="special7">HVAC</h3>
+                    <p class="service-description" data-translate="special7-desc">Heating and cooling systems.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="special8">Steel Works</h3>
+                    <p class="service-description" data-translate="special8-desc">Includes General Steel work . any welding e.g fenece, curtain door , truss .</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Process Steps -->
+    <div class="process-steps">
+        <div class="row text-center">
+            <div class="col-lg-12 mb-5">
+                <h2 class="category-title" data-translate="process-title">Our Process</h2>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title" data-translate="step1">Consultation</h3>
+                    <p class="step-description" data-translate="step1-desc">Understanding your requirements and vision</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title" data-translate="step2">Design</h3>
+                    <p class="step-description" data-translate="step2-desc">Creating detailed plans and designs</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title" data-translate="step3">Construction</h3>
+                    <p class="step-description" data-translate="step3-desc">Executing with precision and quality</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <h3 class="step-title" data-translate="step4">Delivery</h3>
+                    <p class="step-description" data-translate="step4-desc">Final inspection and handover</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="cta-section">
+        <h2 class="cta-title" data-translate="cta-title">Ready to Start Your Project?</h2>
+        <p data-translate="cta-text" style="max-width: 600px; margin: 0 auto 30px; font-size: 18px;">
+            Contact us today for a free consultation and let us bring your construction vision to life.
+        </p>
+        <a href="cont.html" class="cta-button" data-translate="cta-button">Contact Us</a>
+    </div>
+
+</div>
+</section>
+
+<section class="widget-section padding">
+<div class="container">
+<div class="row">
+<div class="col-lg-3 col-sm-6 sm-padding">
+<div class="widget-content">
+<a href="#"><img src="img/danilogo.png" alt="brand"></a>
+<p data-translate="footer-slogan">Building your own home is about desire, fantasy. But it's achievable anyone can do it.</p>
+</div>
+</div>
+<div class="col-lg-2 col-sm-6 sm-padding">
+<div class="widget-content">
+<h4 data-translate="footer-company">Company</h4>
+<ul class="widget-links">
+<li><a href="about-us.html" data-translate="footer-about">About Us</a></li>
+<li><a href="projectss.html" data-translate="footer-services">Services</a></li>
+<li><a href="index-1.html" data-translate="footer-reviews">Clients Reviews</a></li>
+<li><a href="cont.html" data-translate="footer-contact">Contact Us</a></li>
+</ul>
+</div>
+</div>
+<div class="col-lg-3 col-sm-6 sm-padding">
+<div class="widget-content">
+<h4 data-translate="footer-headquarters">Headquarters</h4>
+<p data-translate="footer-address">Ethiopia, Oromia, Adama, 2nd Floor AHY Hotel</p>
+<span>+251942413648</span>
+<br>
+<span>+251913765360</span>
+</div>
+</div>
+<div class="col-lg-4 col-sm-6 sm-padding">
+<div class="widget-content">
+<!-- Add content here if needed -->
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="footer-section align-center">
+<div class="container">
+<p><a href="templateshub.net">Created By Yabesra Mekonen</a></p>
+</div>
+</footer>
+
+<a data-scroll href="#header" id="scroll-to-top"><i class="arrow_carrot-up"></i></a>
+
+<script data-cfasync="false" src="../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+<script src="js/vendor/jquery-1.12.4.min.js"></script>
+<script src="js/vendor/bootstrap.min.js"></script>
+<script src="js/vendor/tether.min.js"></script>
+<script src="js/vendor/headroom.min.js"></script>
+<script src="js/vendor/owl.carousel.min.js"></script>
+<script src="js/vendor/smooth-scroll.min.js"></script>
+<script src="js/vendor/venobox.min.js"></script>
+<script src="js/vendor/jquery.ajaxchimp.min.js"></script>
+<script src="js/vendor/slick.min.js"></script>
+<script src="js/vendor/waypoints.min.js"></script>
+<script src="js/vendor/odometer.min.js"></script>
+<script src="js/vendor/wow.min.js"></script>
+<script src="js/main.js"></script>
+
+<!-- SIMPLE LANGUAGE SWITCHER SCRIPT - UPDATED WITH 3 LANGUAGES -->
+<script>
+// Complete Translations for projectss.html with 3 languages
+const translations = {
+    en: {
+        // Navigation
+        home: "Home",
+        about: "About",
+        services: "Services",
+        pages: "Pages",
+        projects: "Our Projects",
+        "project-details": "Project Details",
+        team: "Our Team",
+        reviews: "Client Review",
+        contact: "Contact",
+        
+        // Page Header
+        "page-title": "Our Services",
+        "page-subtitle": "Daniel Alemayehu General Construction - Comprehensive Construction Solutions",
+        "intro-title": "Complete Construction Services",
+        "intro-text": "At Daniel Alemayehu General Construction, we provide comprehensive construction services from design to completion. Our team of experts ensures quality workmanship, timely delivery, and customer satisfaction in every project.",
+        
+        // Categories
+        category1: "Construction Services",
+        category2: "Specialized Services",
+        
+        // Main Services
+        service1: "Residential Building",
+        "service1-desc": "Complete construction of residential buildings including apartments, villas, and family homes.",
+        service2: "Commercial Building",
+        "service2-desc": "Office buildings, shopping malls, hotels, and other commercial structures.",
+        service3: "Institutional Building",
+        "service3-desc": "Schools, hospitals, universities, and government buildings.",
+        service4: "Industrial Construction",
+        "service4-desc": "Factories, warehouses, and industrial facilities.",
+        service5: "Infrastructure",
+        "service5-desc": "Roads, bridges, and public infrastructure projects.",
+        
+        // Specialized Services
+        special1: "Aluminium Work",
+        "special1-desc": "Windows, doors, curtain walls installation.",
+        special2: "Wood Work",
+        "special2-desc": "Custom woodwork and interior carpentry.",
+        special3: "Electrical",
+        "special3-desc": "Complete electrical wiring systems.",
+        special4: "Plumbing",
+        "special4-desc": "Water supply and drainage systems.",
+        special5: "Painting",
+        "special5-desc": "Interior and exterior painting works.",
+        special6: "Tiling",
+        "special6-desc": "Floor and wall tiling installation.",
+        special7: "HVAC",
+        "special7-desc": "Heating and cooling systems.",
+        special8: "Steel Works",
+        "special8-desc": "Includes General Steel work any welding e.g fenece, curtain door,truss",
+        
+        // Process
+        "process-title": "Our Process",
+        step1: "Consultation",
+        "step1-desc": "Understanding your requirements and vision",
+        step2: "Design",
+        "step2-desc": "Creating detailed plans and designs",
+        step3: "Construction",
+        "step3-desc": "Executing with precision and quality",
+        step4: "Delivery",
+        "step4-desc": "Final inspection and handover",
+        
+        // CTA
+        "cta-title": "Ready to Start Your Project?",
+        "cta-text": "Contact us today for a free consultation and let us bring your construction vision to life.",
+        "cta-button": "Contact Us",
+        
+        // Footer
+        "footer-slogan": "Building your own home is about desire, fantasy. But it's achievable anyone can do it.",
+        "footer-company": "Company",
+        "footer-about": "About Us",
+        "footer-services": "Services",
+        "footer-reviews": "Clients Reviews",
+        "footer-contact": "Contact Us",
+        "footer-headquarters": "Headquarters",
+        "footer-address": "Ethiopia, Oromia, Adama, 2nd Floor AHY Hotel"
+    },
+    am: {
+        // Navigation
+        home: "መነሻ",
+        about: "ስለ እኛ",
+        services: "አገልግሎቶች",
+        pages: "ገጾች",
+        projects: "ፕሮጀክቶቻችን",
+        "project-details": "የፕሮጀክት ዝርዝር",
+        team: "ቡድናችን",
+        reviews: "የደንበኛ አስተያየት",
+        contact: "አግኙን",
+        
+        // Page Header
+        "page-title": "አገልግሎቶቻችን",
+        "page-subtitle": "ዳኒኤል አለማየሁ ጄኔራል ኮንስትራክሽን - ሙሉ የግንባታ መፍትሄዎች",
+        "intro-title": "ሙሉ የግንባታ አገልግሎቶች",
+        "intro-text": "በዳኒኤል አለማየሁ ጄኔራል ኮንስትራክሽን፣ ከንድፍ እስከ ማጠናቀቅ ድረስ ሙሉ የግንባታ አገልግሎቶችን እናቀርባለን። የእኛ ባለሙያ ቡድን ጥራት ያለው ሥራ፣ በጊዜ ማስረከብ እና በእያንዳንዱ ፕሮጀክት ደንበኛ የማሟላትን ያረጋግጣል።",
+        
+        // Categories
+        category1: "የግንባታ አገልግሎቶች",
+        category2: "ልዩ አገልግሎቶች",
+        
+        // Main Services
+        service1: "የመኖሪያ ሕንፃ",
+        "service1-desc": "አፓርታማዎች፣ ቪላዎች እና የቤተሰብ ቤቶችን ጨምሮ የመኖሪያ ሕንፃዎች ሙሉ ግንባታ።",
+        service2: "የንግድ ሕንፃ",
+        "service2-desc": "የቢሮ ሕንፃዎች፣ የገበያ ማእከሎች፣ ሆቴሎች እና ሌሎች የንግድ መዋቅሮች።",
+        service3: "የተቋማት ሕንፃ",
+        "service3-desc": "ትምህርት ቤቶች፣ ሆስፒታሎች፣  እና የመንግስት ሕንፃዎች።",
+        service4: "የኢንዱስትሪ ግንባታ",
+        "service4-desc": "ፋብሪካዎች፣ መጋዘኖች እና የኢንዱስትሪ ተቋማት።",
+        service5: "መሠረተ ልማት",
+        "service5-desc": " ድልድዮች እና የሕዝብ መሠረተ ልማት ፕሮጀክቶች።",
+        
+        // Specialized Services
+        special1: "አሉሚኒየም ሥራ",
+        "special1-desc": "የአሉሚኒየም መስኮቶች፣ በሮች እና ግድግዳ ገበታ ጭነት።",
+        special2: "የእንጨት ሥራ",
+        "special2-desc": "ብጁ የእንጨት ሥራ እና የውስጥ የእንጨት ሥራ።",
+        special3: "ኤሌክትሪክ",
+        "special3-desc": "አጠቃላይ የኤሌክትሪክ ሥራ።",
+        special4: " የውሃ ሥራ",
+        "special4-desc": "የውሃ አቅርቦት እና የፈሳሽ ማውጫ ስርዓቶች።",
+        special5: "የቀለም ሥራ",
+        "special5-desc": "ውስጣዊ እና ውጫዊ የቀለም ሥራዎች።",
+        special6: "የጡብ ሥራ",
+        "special6-desc": "ወለል እና ግድግዳ የጡብ ጭነት።",
+        special7: "HVAC",
+        "special7-desc": "ማሞቂያ እና ማቀዝቀዣ ስርዓቶች።",
+        special8: "የብረት ስራዎች",
+        "special8-desc": "አጠቃላይ የብረት ስራዎችን ያካትታል፤ ማንኛውንም ብየዳ ለምሳሌ አጥር፣ የመጋረጃ በር፣ ትራስ ",
+        
+        // Process
+        "process-title": "የሥራ ሂደታችን",
+        step1: "ምክክር",
+        "step1-desc": "ልዩነቶችዎን እና ራዕይዎን መረዳት",
+        step2: "ንድፍ",
+        "step2-desc": "ዝርዝር ዕቅዶች እና ንድፎች መፍጠር",
+        step3: "ግንባታ",
+        "step3-desc": "በትክክለኛነት እና ጥራት አፈጻጸም",
+        step4: "ማቅረብ",
+        "step4-desc": "መጨረሻ ቁጥጥር እና መስጠት",
+        
+        // CTA
+        "cta-title": "ፕሮጀክትዎን ለመጀመር ዝግጁ ኖት?",
+        "cta-text": "ለነፃ ምክክር ዛሬ ያግኙን እና የግንባታ ራዕይዎን እንድናስፈጽም ያድርጉ።",
+        "cta-button": "አግኙን",
+        
+        // Footer
+        "footer-slogan": "የራስህን ቤት መገንባት ፍላጎት፣ ምኞት ነው። ነገር ግን ማንኛውም ሰው ማድረግ ይችላል።",
+        "footer-company": "ኩባንያ",
+        "footer-about": "ስለ እኛ",
+        "footer-services": "አገልግሎቶች",
+        "footer-reviews": "የደንበኛ አስተያየቶች",
+        "footer-contact": "አግኙን",
+        "footer-headquarters": "መሥራች ቢሮ",
+        "footer-address": "ኢትዮጵያ፣ ኦሮሚያ፣ አዳማ፣ 2ኛ ፎቅ AHY ሆቴል"
+    },
+    om: {
+        // Navigation
+        home: "Mana",
+        about: "Waa'ee Keenya",
+        services: "Tajaajila",
+        pages: "Fuullee",
+        projects: "Pirojeeektota Keenya",
+        "project-details": "Ibsa Pirojeeektii",
+        team: "Gareen Keenya",
+        reviews: "Yaada Dhuunfaa",
+        contact: "Nu Qunnamuu",
+        
+        // Page Header
+        "page-title": "Tajaajila Keenya",
+        "page-subtitle": "Daniel Alemayehu General Construction - Furmaata Ijaarsaa Guutuu",
+        "intro-title": "Tajaajila Ijaarsaa Guutuu",
+        "intro-text": "Daniel Alemayehu General Construction irratti, garaagarummaa tajaajila ijaarsaa garaagarummaa garaagarummaa garaagarummaa garaagarummaa garaagarummaa garaagarummaa garaagarummaa garaagarummaa garaagarummaa.",
+        
+        // Categories
+        category1: "Tajaajila Ijaarsaa",
+        category2: "Tajaajila Addaa",
+        
+        // Main Services
+        service1: "Ijaarsa Mana Jiraataa",
+        "service1-desc": "Ijaarsa manneen jiraataa guutuu, apartimaana, viilaa fi manneen maatii dabalatee.",
+        service2: "Ijaarsa Daldalaa",
+        "service2-desc": "Manneen biroo, maallaqa gurgurtaa, hoteela fi qaama daldalaa birooti.",
+        service3: "Ijaarsa Maamulta",
+        "service3-desc": "Manneen barumsaa, ispiitaala, yuunivarsiitii fi manneen mootummaa.",
+        service4: "Ijaarsa Industry",
+        "service4-desc": "Feektara, godaanaa fi qaama industry.",
+        service5: "Infrastructure",
+        "service5-desc": "Daandii, riqicha fi pirojeeektota infrastraakcharii ummataa.",
+        
+        // Specialized Services
+        special1: "Hojii Aluminiyemii",
+        "special1-desc": "Fakkannaa, balbalaa fi darbii darbiitti.",
+        special2: "Hojii Mukaa",
+        "special2-desc": "Hojii mukaa custoomaa fi hojii carpentry keessaa.",
+        special3: "Elektirikii",
+        "special3-desc": "Sisitemii elektirikii guutuu.",
+        special4: "Hojii Piipii",
+        "special4-desc": "Sisitemii dhiyeenya bishaanii fi dhiyeenya.",
+        special5: "Hojii Malaaqsaa",
+        "special5-desc": "Hojii malaaqsaa keessaafi alaa.",
+        special6: "Hojii Taayilii",
+        "special6-desc": "Gadi fageenyaafi darbii taayilii.",
+        special7: "HVAC",
+        "special7-desc": "Sisitemii ho'ii fi qabaa.",
+        special8: "Hojii Sibiilaa",
+        "special8-desc": "Ijaarsa qaama sibiilaa.",
+        
+        // Process
+        "process-title": "Tarii Hojii Keenya",
+        step1: "Gorsa",
+        "step1-desc": "Fe'uumaa fi argaa kee hubachuu",
+        step2: "Ijaarsa",
+        "step2-desc": "Karooraa fi ijaarsa dabalatee uumuu",
+        step3: "Ijaarsa",
+        "step3-desc": "Hir'achuu qajeelumaafi qulqullinaan",
+        step4: "Kenneessuu",
+        "step4-desc": "Qorannoo xumuraafi kenneessuu",
+        
+        // CTA
+        "cta-title": "Pirojeeektii Keetii Eegaluuf Qophaa'aa?",
+        "cta-text": "Har'a nu qunnamaa gorsa bilisaa armaan gadiif, argaa ijaarsaa kee jiraachisuu nu dhiisi.",
+        "cta-button": "Nu Qunnamuu",
+        
+        // Footer
+        "footer-slogan": "Mana kee ofii ijaarruu fedhii, yaada dha. Garuu namni kamuu hojjechuu danda'a.",
+        "footer-company": "Kampaanii",
+        "footer-about": "Waa'ee Keenya",
+        "footer-services": "Tajaajila",
+        "footer-reviews": "Yaada Dhuunfaa",
+        "footer-contact": "Nu Qunnamuu",
+        "footer-headquarters": "Mana Murtii",
+        "footer-address": "Itoophiyaa, Oromiyaa, Adaamaa, 2ffaa Floor AHY Hotel"
+    }
+};
+
+// Wait for DOM to load
+document.addEventListener('DOMContentLoaded', function() {
+    // Get elements
+    const langToggle = document.getElementById('langToggle');
+    const langOptions = document.getElementById('langOptions');
+    const langArrow = document.getElementById('langArrow');
+    const currentLang = document.getElementById('currentLang');
+    const langOptionButtons = document.querySelectorAll('.language-option');
+    
+    // Check saved language
+    let savedLang = localStorage.getItem('siteLanguage') || 'en';
+    
+    // Apply saved language
+    applyLanguage(savedLang);
+    
+    // Toggle language dropdown
+    langToggle.addEventListener('click', function(e) {
+        e.stopPropagation();
+        langOptions.classList.toggle('show');
+        langArrow.classList.toggle('fa-chevron-down');
+        langArrow.classList.toggle('fa-chevron-up');
+    });
+    
+    // Close dropdown when clicking outside
+    document.addEventListener('click', function() {
+        langOptions.classList.remove('show');
+        langArrow.classList.remove('fa-chevron-up');
+        langArrow.classList.add('fa-chevron-down');
+    });
+    
+    // Language selection
+    langOptionButtons.forEach(button => {
+        button.addEventListener('click', function(e) {
+            e.stopPropagation();
+            const lang = this.getAttribute('data-lang');
+            applyLanguage(lang);
+            langOptions.classList.remove('show');
+            langArrow.classList.remove('fa-chevron-up');
+            langArrow.classList.add('fa-chevron-down');
+        });
+    });
+    
+    // Function to apply language
+    function applyLanguage(lang) {
+        // Save to localStorage
+        localStorage.setItem('siteLanguage', lang);
+        
+        // Update button text
+        let langText = '';
+        switch(lang) {
+            case 'en': langText = 'English'; break;
+            case 'am': langText = 'አማርኛ'; break;
+            case 'om': langText = 'Afan Oromo'; break;
+            default: langText = 'English';
+        }
+        currentLang.textContent = langText;
+        
+        // Update all translatable elements
+        document.querySelectorAll('[data-translate]').forEach(element => {
+            const key = element.getAttribute('data-translate');
+            if (translations[lang] && translations[lang][key]) {
+                element.textContent = translations[lang][key];
+            }
+        });
+        
+        // Update HTML lang attribute
+        document.documentElement.lang = lang;
+        
+        // Debug: Show which language is applied
+        console.log('Language applied:', lang);
+    }
+
+    // Add hover effects to service cards
+    const serviceCards = document.querySelectorAll('.service-card');
+    serviceCards.forEach(card => {
+        card.addEventListener('mouseenter', function() {
+            this.style.transform = 'translateY(-10px)';
+            this.style.boxShadow = '0 20px 40px rgba(52, 152, 219, 0.2)';
+        });
+        
+        card.addEventListener('mouseleave', function() {
+            this.style.transform = 'translateY(0)';
+            this.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.1)';
+        });
+    });
+});
+
+// Debug: Check if script is loading
+console.log("Language switcher script loaded successfully!");
+</script>
+</body>
+<!-- projects.html  29 Nov 2019 03:33:52 GMT -->
+</html>

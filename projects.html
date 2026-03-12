@@ -1,0 +1,1468 @@
+<!doctype html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang=""> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang=""> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang=""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+
+<!-- projects.html - Redesigned with Modern Graphics -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Daniel Alemayehu General Construction Projects Portfolio">
+<meta name="author" content="AlexaTheme">
+<title>Daniel Alemayehu General Construction - Projects Portfolio</title>
+<link rel="shortcut icon" type="image/x-icon" href="danilogo.png">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/fontawesome.min.css">
+<link rel="stylesheet" href="css/themify-icons.css">
+<link rel="stylesheet" href="css/elegant-line-icons.css">
+<link rel="stylesheet" href="css/elegant-font-icons.css">
+<link rel="stylesheet" href="css/flaticon.css">
+<link rel="stylesheet" href="css/animate.min.css">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/slick.css">
+<link rel="stylesheet" href="css/slider.css">
+<link rel="stylesheet" href="css/odometer.min.css">
+<link rel="stylesheet" href="css/venobox/venobox.css">
+<link rel="stylesheet" href="css/owl.carousel.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script src="js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
+
+<style>
+/* EXACT SAME LANGUAGE SWITCHER FROM INDEX.HTML */
+.language-switcher {
+    position: fixed;
+    top: 120px;
+    right: 20px;
+    z-index: 99999;
+    background: #3498db;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    animation: bounceInRight 1s ease 0.5s both;
+}
+
+.language-switcher:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.language-switcher button {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 10px;
+    width: 100%;
+    transition: all 0.3s;
+    font-size: 15px;
+}
+
+.language-switcher button:hover {
+    background: #2980b9;
+    transform: scale(1.02);
+}
+
+.language-options {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    display: none;
+    overflow: hidden;
+    animation: slideDown 0.3s ease forwards;
+    max-height: 0;
+    opacity: 0;
+}
+
+.language-options.show {
+    display: block;
+    max-height: 200px;
+    opacity: 1;
+    animation: slideDown 0.4s ease forwards;
+}
+
+.language-option {
+    padding: 12px 20px;
+    cursor: pointer;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.language-option:last-child {
+    border-bottom: none;
+}
+
+.language-option:hover {
+    background: linear-gradient(90deg, #3498db, #2980b9);
+    color: white;
+    padding-left: 25px;
+    transform: translateX(5px);
+}
+
+.language-option i {
+    font-size: 18px;
+    width: 20px;
+    text-align: center;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .language-switcher {
+        top: 100px;
+        right: 10px;
+        width: 160px;
+    }
+    
+    .language-switcher button {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}
+
+/* Make sure text is visible when translated */
+[data-translate] {
+    transition: all 0.4s ease;
+}
+
+/* Animation keyframes */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+        max-height: 0;
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        max-height: 200px;
+    }
+}
+
+@keyframes bounceInRight {
+    from {
+        opacity: 0;
+        transform: translateX(300px);
+    }
+    60% {
+        opacity: 1;
+        transform: translateX(-20px);
+    }
+    80% {
+        transform: translateX(10px);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+/* Floating animation for elements */
+.floating-element {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Pulse animation */
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Enhanced hover effects */
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+/* Modern Projects Page Styles */
+:root {
+    --primary-color: #3498db;
+    --secondary-color: #2c3e50;
+    --accent-color: #e74c3c;
+    --light-bg: #f8f9fa;
+    --gradient-primary: linear-gradient(135deg, #3498db, #2c3e50);
+    --gradient-accent: linear-gradient(135deg, #e74c3c, #c0392b);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+}
+
+/* Enhanced Header */
+.page-header {
+    background: linear-gradient(rgba(44, 62, 80, 0.9), rgba(52, 152, 219, 0.9)), url('img/construction-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,0 L100,100 Z" fill="white" opacity="0.1"/></svg>');
+    background-size: cover;
+}
+
+.page-content h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 3.5rem;
+    color: white;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+}
+
+.page-content h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: var(--accent-color);
+    border-radius: 2px;
+}
+
+.page-content p {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Projects Filter */
+.projects-filter {
+    background: var(--light-bg);
+    padding: 30px 0;
+    margin-bottom: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.filter-btn {
+    background: white;
+    border: 2px solid #e0e0e0;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    color: #666;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+.filter-btn:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+.filter-btn.active {
+    background: var(--gradient-primary);
+    color: white;
+    border-color: transparent;
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+}
+
+/* Modern Projects Grid */
+.projects-section {
+    padding: 80px 0;
+    background: linear-gradient(to bottom, #ffffff, #f8f9fa);
+}
+
+.project-item {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    background: white;
+    height: 350px;
+}
+
+.project-item:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.project-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.project-item:hover img {
+    transform: scale(1.1);
+}
+
+.project-item .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.8) 100%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.project-item:hover .overlay {
+    opacity: 1;
+}
+
+.view-icon {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-color);
+    text-decoration: none;
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    z-index: 2;
+}
+
+.view-icon:hover {
+    background: var(--primary-color);
+    color: white;
+    transform: scale(1.1);
+}
+
+.project-item:hover .view-icon {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.projects-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 30px;
+    transform: translateY(100%);
+    transition: transform 0.4s ease;
+    background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+    z-index: 1;
+}
+
+.project-item:hover .projects-content {
+    transform: translateY(0);
+}
+
+.projects-content .category {
+    display: inline-block;
+    background: var(--accent-color);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.projects-content .category:hover {
+    background: #c0392b;
+    transform: translateY(-2px);
+}
+
+.projects-content .tittle {
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin: 0;
+    text-decoration: none;
+    display: block;
+    transition: color 0.3s ease;
+}
+
+.projects-content .tittle:hover {
+    color: var(--accent-color);
+}
+
+/* Project Stats */
+.project-stats {
+    background: var(--gradient-primary);
+    padding: 60px 0;
+    margin: 80px 0;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.project-stats::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,100 L50,0 L100,100 Z" fill="white" opacity="0.05"/></svg>');
+    background-size: cover;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 20px;
+}
+
+.stat-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.stat-number {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+.stat-label {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Enhanced Footer */
+.widget-section {
+    background: var(--secondary-color);
+    color: white;
+    padding: 80px 0 40px;
+}
+
+.widget-content h4 {
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.widget-content h4::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 3px;
+    background: var(--accent-color);
+}
+
+.widget-links li {
+    margin-bottom: 12px;
+}
+
+.widget-links a {
+    color: #bbb;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.widget-links a:hover {
+    color: white;
+    transform: translateX(5px);
+}
+
+.footer-section {
+    background: #1a252f;
+    padding: 30px 0;
+    color: #777;
+}
+
+.footer-section a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: var(--accent-color);
+}
+
+/* Animation Keyframes */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .language-switcher {
+        top: 100px;
+        right: 10px;
+    }
+    
+    .page-content h2 {
+        font-size: 2.5rem;
+    }
+    
+    .filter-buttons {
+        gap: 10px;
+    }
+    
+    .filter-btn {
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+    
+    .project-item {
+        height: 300px;
+    }
+    
+    .stat-number {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .page-header {
+        padding: 70px 0;
+    }
+    
+    .page-content h2 {
+        font-size: 2rem;
+    }
+    
+    .project-item {
+        height: 250px;
+    }
+    
+    .projects-content {
+        padding: 20px;
+    }
+    
+    .projects-content .tittle {
+        font-size: 1.2rem;
+    }
+}
+</style>
+</head>
+<body>
+<!--[if lt IE 8]>
+<p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
+<![endif]-->
+
+<div class="site-preloader-wrap">
+<div class="spinner"></div>
+</div>
+
+<!-- EXACT SAME LANGUAGE SWITCHER FROM INDEX.HTML -->
+<div class="language-switcher floating-element" id="languageSwitcher">
+    <button id="langToggle">
+        <i class="fas fa-globe"></i>
+        <span id="currentLang">English</span>
+        <i class="fas fa-chevron-down" id="langArrow"></i>
+    </button>
+    <div class="language-options" id="langOptions">
+        <div class="language-option" data-lang="en">
+            <i class="fas fa-flag-usa"></i>
+            <span>English</span>
+        </div>
+        <div class="language-option" data-lang="am">
+            <i class="fas fa-flag"></i>
+            <span>አማርኛ</span>
+        </div>
+        <div class="language-option" data-lang="om">
+            <i class="fas fa-flag"></i>
+            <span>Afan Oromo</span>
+        </div>
+    </div>
+</div>
+
+<!-- EXACT SAME HEADER FROM INDEX.HTML -->
+<header class="header">
+<div class="primary-header">
+<div class="container">
+<div class="primary-header-inner">
+<div class="header-logo hover-lift">
+<a href="#"><img src="img/danilogo.png" alt="Daniel Alemayehu General Construction"></a>
+</div>
+<div class="header-menu-wrap">
+<ul class="dl-menu">
+<li><a href="index.html" data-translate="home">Home</a></li>
+<li><a href="about-us.html" data-translate="about">About Us</a></li>
+<li><a href="projectss.html" data-translate="services">Services</a></li>
+<li><a href="#" data-translate="pages">Pages</a>
+<ul>
+<li><a href="projects.html" data-translate="our_projects">Our Projects</a></li>
+<li><a href="project-single.html" data-translate="project_single">Project Single</a></li>
+<li><a href="team.html" data-translate="our_team">Our Team</a></li>
+<li><a href="index-1.html" data-translate="client_reviews">Client Reviews</a></li>
+</ul>
+</li>
+<li><a href="cont.html" data-translate="contact">Contact</a></li>
+</ul>
+</div>
+
+<div class="mobile-menu-icon">
+<div class="burger-menu">
+<div class="line-menu line-half first-line"></div>
+<div class="line-menu"></div>
+<div class="line-menu line-half last-line"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+
+<section class="page-header padding">
+<div class="container">
+<div class="page-content text-center">
+<h2 data-translate="projects_image">Our Construction Portfolio</h2>
+<p data-translate="company_name">Showcasing Excellence in Every Project - Daniel Alemayehu General Construction.</p>
+</div>
+</div>
+</section>
+
+<!-- Projects Filter -->
+<section class="projects-filter">
+<div class="container">
+<div class="filter-buttons">
+    <button class="filter-btn active" data-filter="all" data-translate="all_projects">All Projects</button>
+    <button class="filter-btn" data-filter="architecture" data-translate="architecture">Architecture</button>
+    <button class="filter-btn" data-filter="interior" data-translate="interior">Interior</button>
+    <button class="filter-btn" data-filter="design" data-translate="design">Design</button>
+    <button class="filter-btn" data-filter="commercial" data-translate="commercial">Commercial</button>
+</div>
+</div>
+</section>
+
+<section class="projects-section padding">
+<div class="container">
+<div class="row">
+    
+<div class="col-lg-4 col-sm-6 padding-15">
+<div class="project-item hover-lift" data-category="architecture">
+<img src="img/0011.jpg" alt="Modern Architecture Project">
+<div class="overlay"></div>
+<a href="img/0011.jpg" class="view-icon venobox" data-gall="projectGallery"> <i class="fas fa-expand"></i></a>
+<div class="projects-content">
+<a href="#" class="category" data-translate="architecture">Architecture</a>
+<h3><a href="#" class="tittle" data-translate="modern_villa">Modern Villa Complex</a></h3>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-sm-6 padding-15">
+<div class="project-item hover-lift" data-category="commercial">
+<img src="img/0m.jpg" alt="Commercial Building">
+<div class="overlay"></div>
+<a href="img/0m.jpg" class="view-icon venobox" data-gall="projectGallery"> <i class="fas fa-expand"></i></a>
+<div class="projects-content">
+<a href="#" class="category" data-translate="commercial">Commercial</a>
+<h3><a href="#" class="tittle" data-translate="business_center">Business Center Adama</a></h3>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-sm-6 padding-15">
+<div class="project-item hover-lift" data-category="architecture">
+<img src="img/3.jpg" alt="Residential Complex">
+<div class="overlay"></div>
+<a href="img/3.jpg" class="view-icon venobox" data-gall="projectGallery"> <i class="fas fa-expand"></i></a>
+<div class="projects-content">
+<a href="#" class="category" data-translate="architecture">Architecture</a>
+<h3><a href="#" class="tittle" data-translate="residential_complex">Residential Complex</a></h3>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-sm-6 padding-15">
+<div class="project-item hover-lift" data-category="interior">
+<img src="img/m5.jpg" alt="Luxury Interior Design">
+<div class="overlay"></div>
+<a href="img/m5.jpg" class="view-icon venobox" data-gall="projectGallery"> <i class="fas fa-expand"></i></a>
+<div class="projects-content">
+<a href="#" class="category" data-translate="interior">Interior</a>
+<h3><a href="#" class="tittle" data-translate="luxury_interior">Luxury Interior Design</a></h3>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-sm-6 padding-15">
+<div class="project-item hover-lift" data-category="design">
+<img src="img/1.jpg" alt="Innovative Design Project">
+<div class="overlay"></div>
+<a href="img/1.jpg" class="view-icon venobox" data-gall="projectGallery"> <i class="fas fa-expand"></i></a>
+<div class="projects-content">
+<a href="#" class="category" data-translate="design">Design</a>
+<h3><a href="#" class="tittle" data-translate="innovative_design">Innovative Design Project</a></h3>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-sm-6 padding-15">
+<div class="project-item hover-lift" data-category="architecture">
+<img src="img/0011.jpg" alt="Architectural Masterpiece">
+<div class="overlay"></div>
+<a href="img/0011.jpg" class="view-icon venobox" data-gall="projectGallery"> <i class="fas fa-expand"></i></a>
+<div class="projects-content">
+<a href="#" class="category" data-translate="architecture">Architecture</a>
+<h3><a href="#" class="tittle" data-translate="architectural_masterpiece">Architectural Masterpiece</a></h3>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-sm-6 padding-15">
+<div class="project-item hover-lift" data-category="commercial">
+<img src="img/91.jpg" alt="Office Tower">
+<div class="overlay"></div>
+<a href="img/91.jpg" class="view-icon venobox" data-gall="projectGallery"> <i class="fas fa-expand"></i></a>
+<div class="projects-content">
+<a href="#" class="category" data-translate="commercial">Commercial</a>
+<h3><a href="#" class="tittle" data-translate="office_tower">Office Tower Development</a></h3>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-sm-6 padding-15">
+<div class="project-item hover-lift" data-category="architecture">
+<img src="img/44m.jpg" alt="Urban Development">
+<div class="overlay"></div>
+<a href="img/44m.jpg" class="view-icon venobox" data-gall="projectGallery"> <i class="fas fa-expand"></i></a>
+<div class="projects-content">
+<a href="#" class="category" data-translate="architecture">Architecture</a>
+<h3><a href="#" class="tittle" data-translate="urban_development">Urban Development Project</a></h3>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-sm-6 padding-15">
+<div class="project-item hover-lift" data-category="interior">
+<img src="img/5555.jpg" alt="Modern Interior">
+<div class="overlay"></div>
+<a href="img/5555.jpg" class="view-icon venobox" data-gall="projectGallery"> <i class="fas fa-expand"></i></a>
+<div class="projects-content">
+<a href="#" class="category" data-translate="interior">Interior</a>
+<h3><a href="#" class="tittle" data-translate="modern_interior">Modern Interior Solutions</a></h3>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-sm-6 padding-15">
+<div class="project-item hover-lift" data-category="design">
+<img src="img/4m.jpg" alt="Creative Design">
+<div class="overlay"></div>
+<a href="img/4m.jpg" class="view-icon venobox" data-gall="projectGallery"> <i class="fas fa-expand"></i></a>
+<div class="projects-content">
+<a href="#" class="category" data-translate="design">Design</a>
+<h3><a href="#" class="tittle" data-translate="creative_design">Creative Design Concept</a></h3>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-sm-6 padding-15">
+<div class="project-item hover-lift" data-category="architecture">
+<img src="img/11m.jpg" alt="Sustainable Architecture">
+<div class="overlay"></div>
+<a href="img/11m.jpg" class="view-icon venobox" data-gall="projectGallery"> <i class="fas fa-expand"></i></a>
+<div class="projects-content">
+<a href="#" class="category" data-translate="architecture">Architecture</a>
+<h3><a href="#" class="tittle" data-translate="sustainable_architecture">Sustainable Architecture</a></h3>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-sm-6 padding-15">
+<div class="project-item hover-lift" data-category="design">
+<img src="img/9m.jpg" alt="Design Innovation">
+<div class="overlay"></div>
+<a href="img/9m.jpg" class="view-icon venobox" data-gall="projectGallery"> <i class="fas fa-expand"></i></a>
+<div class="projects-content">
+<a href="#" class="category" data-translate="design">Design</a>
+<h3><a href="#" class="tittle" data-translate="design_innovation">Design Innovation Hub</a></h3>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Project Statistics -->
+<section class="project-stats">
+<div class="container">
+<div class="row">
+<div class="col-lg-3 col-md-6">
+<div class="stat-item">
+    <div class="stat-icon">
+        <i class="fas fa-building"></i>
+    </div>
+    <div class="stat-number" data-count="3">0</div>
+    <div class="stat-label" data-translate="projects_completed">Projects Completed</div>
+</div>
+</div>
+<div class="col-lg-3 col-md-6">
+<div class="stat-item">
+    <div class="stat-icon">
+        <i class="fas fa-users"></i>
+    </div>
+    <div class="stat-number" data-count="8">0</div>
+    <div class="stat-label" data-translate="happy_clients">Happy Clients</div>
+</div>
+</div>
+
+   
+<div class="col-lg-3 col-md-6">
+<div class="stat-item">
+    <div class="stat-icon">
+        <i class="fas fa-hard-hat"></i>
+    </div>
+    <div class="stat-number" data-count="20">0</div>
+    <div class="stat-label" data-translate="team_members">Team Members</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="widget-section padding">
+<div class="container">
+<div class="row">
+<div class="col-lg-3 col-sm-6 sm-padding">
+<div class="widget-content hover-lift">
+<a href="#"><img src="img/danilogo.png" alt="brand"></a>
+<p data-translate="footer_description">Building dreams into reality. Every project is a testament to our commitment to excellence, innovation, and quality craftsmanship that stands the test of time.</p>
+</div>
+</div>
+<div class="col-lg-2 col-sm-6 sm-padding">
+<div class="widget-content hover-lift">
+<h4 data-translate="company">Company</h4>
+<ul class="widget-links">
+<li><a href="about-us.html" data-translate="about_us">About Us</a></li>
+<li><a href="services-2.html" data-translate="our_services">Our Services</a></li>
+<li><a href="index-1.html" data-translate="clients_reviews">Clients Reviews</a></li>
+<li><a href="cont.html" data-translate="contact_us">Contact Us</a></li>
+</ul>
+</div>
+</div>
+<div class="col-lg-3 col-sm-6 sm-padding">
+<div class="widget-content hover-lift">
+<h4 data-translate="headquarters">Headquarters</h4>
+<p data-translate="address">Ethiopia, Oromia, Adama, 2nd Floor AHY Hotel</p>
+<p>dacon836@gmail.com</p>
+<span>+251942413648</span><br>
+<span>+251913765360</span>
+</div>
+</div>
+<div class="col-lg-4 col-sm-6 sm-padding">
+<div class="widget-content hover-lift">
+<div class="social-links">
+<h4 data-translate="follow_us">Follow Us</h4>
+<a href="https://www.tiktok.com/@danigeneralconstruction" target="_blank" class="social-icon floating-element"><i class="fab fa-tiktok"></i></a>
+<a href="https://t.me/DACON48" target="_blank" class="social-icon floating-element"><i class="fab fa-telegram"></i></a>
+<a href="https://www.youtube.com/@danigeneralconstruction" target="_blank" class="social-icon floating-element"><i class="fab fa-youtube"></i></a>
+<a href="mailto:dacon836@gmail.com" class="social-icon floating-element"><i class="fas fa-envelope"></i></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="footer-section align-center">
+<div class="container">
+<p><a href="templateshub.net" data-translate="created_by">Created By Yabesra Mekonen</a> | <span data-translate="copyright">© 2024 Daniel Alemayehu General Construction. All rights reserved.</span></p>
+</div>
+</footer>
+
+<a data-scroll href="#header" id="scroll-to-top"><i class="arrow_carrot-up floating-element"></i></a>
+
+<script data-cfasync="false" src="../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+<script src="js/vendor/jquery-1.12.4.min.js"></script>
+<script src="js/vendor/bootstrap.min.js"></script>
+<script src="js/vendor/tether.min.js"></script>
+<script src="js/vendor/headroom.min.js"></script>
+<script src="js/vendor/owl.carousel.min.js"></script>
+<script src="js/vendor/smooth-scroll.min.js"></script>
+<script src="js/vendor/venobox.min.js"></script>
+<script src="js/vendor/jquery.ajaxchimp.min.js"></script>
+<script src="js/vendor/slick.min.js"></script>
+<script src="js/vendor/waypoints.min.js"></script>
+<script src="js/vendor/odometer.min.js"></script>
+<script src="js/vendor/wow.min.js"></script>
+<script src="js/main.js"></script>
+
+<!-- EXACT SAME LANGUAGE SWITCHER SCRIPT FROM INDEX.HTML (with projects page translations) -->
+<script>
+// Complete Translations for Projects Page with Afan Oromo
+const translations = {
+    en: {
+        // Navigation
+        home: "Home",
+        about: "About Us",
+        services: "Services",
+        pages: "Pages",
+        our_projects: "Our Projects",
+        project_single: "Project Single",
+        our_team: "Our Team",
+        client_reviews: "Client Reviews",
+        contact: "Contact",
+        
+        // Page header
+        projects_image: "Our Construction Portfolio",
+        company_name: "Showcasing Excellence in Every Project - Daniel Alemayehu General Construction.",
+        
+        // Filter buttons
+        all_projects: "All Projects",
+        commercial: "Commercial",
+        
+        // Project categories
+        interior: "Interior",
+        architecture: "Architecture",
+        design: "Design",
+        
+        // Project titles
+        modern_villa: "Modern Villa Complex",
+        business_center: "Business Center Adama",
+        residential_complex: "Residential Complex",
+        luxury_interior: "Luxury Interior Design",
+        innovative_design: "Innovative Design Project",
+        architectural_masterpiece: "Architectural Masterpiece",
+        office_tower: "Office Tower Development",
+        urban_development: "Urban Development Project",
+        modern_interior: "Modern Interior Solutions",
+        creative_design: "Creative Design Concept",
+        sustainable_architecture: "Sustainable Architecture",
+        design_innovation: "Design Innovation Hub",
+        
+        // Statistics
+        projects_completed: "Projects Completed",
+        happy_clients: "Happy Clients",
+        awards_won: "Awards Won",
+        team_members: "Team Members",
+        
+        // Footer
+        footer_description: "Building dreams into reality. Every project is a testament to our commitment to excellence, innovation, and quality craftsmanship that stands the test of time.",
+        company: "Company",
+        about_us: "About Us",
+        our_services: "Our Services",
+        clients_reviews: "Clients Reviews",
+        contact_us: "Contact Us",
+        headquarters: "Headquarters",
+        address: "Ethiopia, Oromia, Adama, 2nd Floor AHY Hotel",
+        follow_us: "Follow Us",
+        created_by: "Created By Yabesra Mekonen",
+        copyright: "© 2024 Daniel Alemayehu General Construction. All rights reserved."
+    },
+    am: {
+        // Navigation
+        home: "መነሻ",
+        about: "ስለ እኛ",
+        services: "አገልግሎቶች",
+        pages: "ገጾች",
+        our_projects: "ፕሮጀክቶቻችን",
+        project_single: "ፕሮጀክት ዝርዝር",
+        our_team: "ቡድናችን",
+        client_reviews: "የደንበኞች አስተያየት",
+        contact: "አግኙን",
+        
+        // Page header
+        projects_image: "የእኛ ግንባታ ፖርትፎሊዮ",
+        company_name: "በእያንዳንዱ ፕሮጀክት አምርተን - ዳንኤል አለማየሁ አጠቃላይ ግንባታ.",
+        
+        // Filter buttons
+        all_projects: "ሁሉም ፕሮጀክቶች",
+        commercial: "ንግድ",
+        
+        // Project categories
+        interior: "ውስጥ",
+        architecture: "ስነ-ህንፃ",
+        design: "ዲዛይን",
+        
+        // Project titles
+        modern_villa: "ዘመናዊ ቪላ ኮምፕሌክስ",
+        business_center: "የንግድ ማዕከል አዳማ",
+        residential_complex: "ሪዚደንሻል ኮምፕሌክስ",
+        luxury_interior: "ልዩ ውስጣዊ ዲዛይን",
+        innovative_design: "ፈጠራዊ ዲዛይን ፕሮጀክት",
+        architectural_masterpiece: "ስነ-ህንፃ ሥራ",
+        office_tower: "የቢሮ ተራ ልማት",
+        urban_development: "የከተማ ልማት ፕሮጀክት",
+        modern_interior: "ዘመናዊ ውስጣዊ መፍትሄዎች",
+        creative_design: "ፈጠራዊ ዲዛይን ጽንሰ-ሀሳብ",
+        sustainable_architecture: "ቀጣይነት ያለው ስነ-ህንፃ",
+        design_innovation: "የዲዛይን ፈጠራ ማዕከል",
+        
+        // Statistics
+        projects_completed: "የተጠናቀቁ ፕሮጀክቶች",
+        happy_clients: "ደስተኛ ደንበኞች",
+        awards_won: "የተጎናጸፉ ሽልማቶች",
+        team_members: "የቡድን አባላት",
+        
+        // Footer
+        footer_description: "ህልሞችን ወደ እውነት መቀየር። እያንዳንዱ ፕሮጀክት ለልህቀት፣ ለፈጠራ እና ለጊዜ ሙከራ የሚቋቋም ጥራት ያለው ስራ የትዕግስትነታችን ማስረጃ ነው።",
+        company: "ኩባንያ",
+        about_us: "ስለ እኛ",
+        our_services: "የኛ አገልግሎቶች",
+        clients_reviews: "የደንበኞች አስተያየቶች",
+        contact_us: "አግኙን",
+        headquarters: "ዋና መሥሪያ ቤት",
+        address: "ኢትዮጵያ፣ ኦሮሚያ፣ አዳማ፣ 2ኛ ፎቅ AHY ሆቴል",
+        follow_us: "ተከተሉን",
+        created_by: "የተሰራው በያበስራ መኮንን",
+        copyright: "© 2024 ዳንኤል አለማየሁ አጠቃላይ ግንባታ. ሁሉም መብቶች የተጠበቁ ናቸው።"
+    },
+    om: {
+        // Navigation - Afan Oromo
+        home: "Mana",
+        about: "Waa'ee Keenya",
+        services: "Tajaajiloota",
+        pages: "Fuulli",
+        our_projects: "Pirootiizeetiin Keenya",
+        project_single: "Pirootiizeetii Tokkoffaa",
+        our_team: "Gareen Keenya",
+        client_reviews: "Murtii Warra Tajaajila Fudhatan",
+        contact: "Nu Qunnamaa",
+        
+        // Page header - Afan Oromo
+        projects_image: "Ijaarsa Keenya Portfolio",
+        company_name: "Pirootiizota hunda keessatti gaariitti mul'isuu - Daniel Alemayehu General Construction.",
+        
+        // Filter buttons - Afan Oromo
+        all_projects: "Pirootiizota Hunda",
+        commercial: "Daldalaa",
+        
+        // Project categories - Afan Oromo
+        interior: "Keessa",
+        architecture: "Ijaarsi",
+        design: "Saayinsi",
+        
+        // Project titles - Afan Oromo
+        modern_villa: "Haala Ammayyaa Villa Complex",
+        business_center: "Business Center Adaamaa",
+        residential_complex: "Residential Complex",
+        luxury_interior: "Luxury Interior Saayinsi",
+        innovative_design: "Pirootiizota Saayinsii Haaraa",
+        architectural_masterpiece: "Ijaarsi Masterpiece",
+        office_tower: "Ijaarsa Tower Office",
+        urban_development: "Pirootiizota Horii Magaalaa",
+        modern_interior: "Furmaata Keessaa Ammayyaa",
+        creative_design: "Yaada Saayinsii Uumamaa",
+        sustainable_architecture: "Ijaarsi Dhaabbataa",
+        design_innovation: "Hub Saayinsii Haaraa",
+        
+        // Statistics - Afan Oromo
+        projects_completed: "Pirootiizota Xumuran",
+        happy_clients: "Miilaawaa Gammadan",
+        awards_won: "Baalaa Inni Argan",
+        team_members: "Miseensa Garee",
+        
+        // Footer - Afan Oromo
+        footer_description: "Abjuu dhugaa ta'utti jijjiiruu. Pirootiizota hundi kanneen akka miliyoonatti to'achuuf, uumamaaf, dhaabbannaa yeroo irratti dhaabbatanii hojii gaarii to'achuuf yaada keenya agarsiisa.",
+        company: "Kampaanii",
+        about_us: "Waa'ee Keenya",
+        our_services: "Tajaajiloota Keenya",
+        clients_reviews: "Murtii Warra Tajaajila Fudhatan",
+        contact_us: "Nu Qunnamaa",
+        headquarters: "Mootummaa Guddaa",
+        address: "Itoophiyaa, Oromiyaa, Adaamaa, Floor 2ffaa Hoteela AHY",
+        follow_us: "Nu Hordofaa",
+        created_by: "Kan Ijaarsan Yabesra Mekonen",
+        copyright: "© 2024 Daniel Alemayehu General Construction. Mirgi Hunda Kan Ofiin Qabu."
+    }
+};
+
+// Wait for DOM to load
+document.addEventListener('DOMContentLoaded', function() {
+    console.log("Projects page language switcher loaded!");
+    
+    // Hide default preloader
+    const defaultPreloader = document.querySelector('.site-preloader-wrap');
+    if (defaultPreloader) {
+        defaultPreloader.style.display = 'none';
+    }
+    
+    // Get elements
+    const langToggle = document.getElementById('langToggle');
+    const langOptions = document.getElementById('langOptions');
+    const langArrow = document.getElementById('langArrow');
+    const currentLang = document.getElementById('currentLang');
+    const langOptionButtons = document.querySelectorAll('.language-option');
+    
+    // Check saved language from localStorage
+    let savedLang = localStorage.getItem('siteLanguage') || 'en';
+    
+    // Apply saved language
+    applyLanguage(savedLang);
+    
+    // Toggle language dropdown with animation
+    langToggle.addEventListener('click', function(e) {
+        e.stopPropagation();
+        langOptions.classList.toggle('show');
+        langArrow.classList.toggle('fa-chevron-down');
+        langArrow.classList.toggle('fa-chevron-up');
+        
+        // Add bounce effect
+        this.style.transform = 'scale(0.95)';
+        setTimeout(() => {
+            this.style.transform = 'scale(1)';
+        }, 150);
+    });
+    
+    // Close dropdown when clicking outside
+    document.addEventListener('click', function(e) {
+        if (!languageSwitcher.contains(e.target)) {
+            langOptions.classList.remove('show');
+            langArrow.classList.remove('fa-chevron-up');
+            langArrow.classList.add('fa-chevron-down');
+        }
+    });
+    
+    // Language selection with animation
+    langOptionButtons.forEach(button => {
+        button.addEventListener('click', function(e) {
+            e.stopPropagation();
+            const lang = this.getAttribute('data-lang');
+            
+            // Add click animation
+            this.style.background = '#2c3e50';
+            this.style.color = 'white';
+            setTimeout(() => {
+                this.style.background = '';
+                this.style.color = '';
+            }, 300);
+            
+            applyLanguage(lang);
+            langOptions.classList.remove('show');
+            langArrow.classList.remove('fa-chevron-up');
+            langArrow.classList.add('fa-chevron-down');
+            
+            // Show language change notification
+            showLanguageNotification(lang);
+        });
+    });
+    
+    // Function to apply language
+    function applyLanguage(lang) {
+        console.log('Applying language:', lang);
+        
+        // Save to localStorage
+        localStorage.setItem('siteLanguage', lang);
+        
+        // Update button text
+        currentLang.textContent = lang === 'en' ? 'English' : 
+                                 lang === 'am' ? 'አማርኛ' : 
+                                 'Afan Oromo';
+        
+        // Update HTML lang attribute
+        document.documentElement.lang = lang;
+        
+        // Update page title
+        if (lang === 'am') {
+            document.title = 'ፕሮጀክቶች - ዳንኤል አለማየሁ ጂንራል ኮንስትራክሽን';
+        } else if (lang === 'om') {
+            document.title = 'Pirootiizota - Daniel Alemayehu General Construction';
+        } else {
+            document.title = 'Projects Portfolio - Daniel Alemayehu General Construction';
+        }
+        
+        // Update all translatable elements
+        let translatedCount = 0;
+        document.querySelectorAll('[data-translate]').forEach(element => {
+            const key = element.getAttribute('data-translate');
+            if (translations[lang] && translations[lang][key]) {
+                element.textContent = translations[lang][key];
+                translatedCount++;
+                
+                // Add fade animation to translated elements
+                element.style.opacity = '0';
+                element.style.transform = 'translateY(10px)';
+                setTimeout(() => {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                    element.style.transition = 'all 0.5s ease';
+                }, 50);
+            }
+        });
+        
+        console.log('Translated elements:', translatedCount);
+    }
+    
+    // Function to show language change notification
+    function showLanguageNotification(lang) {
+        const messages = {
+            en: 'Language changed to English',
+            am: 'ቋንቋ ወደ አማርኛ ተቀይሯል',
+            om: 'Afaan Afaan Oromootti jijjirame'
+        };
+        
+        // Create notification element
+        const notification = document.createElement('div');
+        notification.className = 'language-notification';
+        notification.textContent = messages[lang];
+        notification.style.cssText = `
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            z-index: 999999;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.5s ease;
+            font-weight: 500;
+        `;
+        
+        document.body.appendChild(notification);
+        
+        // Animate in
+        setTimeout(() => {
+            notification.style.opacity = '1';
+            notification.style.transform = 'translateY(0)';
+        }, 10);
+        
+        // Remove after 3 seconds
+        setTimeout(() => {
+            notification.style.opacity = '0';
+            notification.style.transform = 'translateY(20px)';
+            setTimeout(() => {
+                if (notification.parentNode) {
+                    document.body.removeChild(notification);
+                }
+            }, 500);
+        }, 3000);
+    }
+    
+    // Initialize animations
+    if (typeof WOW !== 'undefined') {
+        new WOW({
+            boxClass: 'wow',
+            animateClass: 'animated',
+            offset: 100,
+            mobile: true,
+            live: true
+        }).init();
+    }
+    
+    // Add hover effects to floating elements
+    const floatingElements = document.querySelectorAll('.floating-element');
+    floatingElements.forEach(el => {
+        el.addEventListener('mouseenter', function() {
+            this.style.animationPlayState = 'paused';
+        });
+        
+        el.addEventListener('mouseleave', function() {
+            this.style.animationPlayState = 'running';
+        });
+    });
+    
+    // Add scroll animation to language switcher
+    window.addEventListener('scroll', function() {
+        const languageSwitcher = document.getElementById('languageSwitcher');
+        if (window.scrollY > 100) {
+            languageSwitcher.style.top = '80px';
+        } else {
+            languageSwitcher.style.top = '120px';
+        }
+    });
+    
+    // Projects Filter Functionality
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectItems = document.querySelectorAll('.project-item');
+    
+    filterButtons.forEach(button => {
+        button.addEventListener('click', function() {
+            // Remove active class from all buttons
+            filterButtons.forEach(btn => btn.classList.remove('active'));
+            
+            // Add active class to clicked button
+            this.classList.add('active');
+            
+            const filterValue = this.getAttribute('data-filter');
+            
+            projectItems.forEach(item => {
+                if (filterValue === 'all') {
+                    item.style.display = 'block';
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                        item.style.transform = 'scale(1)';
+                    }, 100);
+                } else if (item.getAttribute('data-category') === filterValue) {
+                    item.style.display = 'block';
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                        item.style.transform = 'scale(1)';
+                    }, 100);
+                } else {
+                    item.style.opacity = '0';
+                    item.style.transform = 'scale(0.8)';
+                    setTimeout(() => {
+                        item.style.display = 'none';
+                    }, 300);
+                }
+            });
+        });
+    });
+    
+    // Animated Counter for Stats
+    const statNumbers = document.querySelectorAll('.stat-number');
+    
+    const animateCounter = (element) => {
+        const target = parseInt(element.getAttribute('data-count'));
+        const duration = 2000; // 2 seconds
+        const increment = target / (duration / 16); // 60fps
+        let current = 0;
+        
+        const timer = setInterval(() => {
+            current += increment;
+            if (current >= target) {
+                element.textContent = target + '+';
+                clearInterval(timer);
+            } else {
+                element.textContent = Math.floor(current) + '+';
+            }
+        }, 16);
+    };
+    
+    // Initialize counter when in viewport
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                statNumbers.forEach(number => {
+                    animateCounter(number);
+                });
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.5 });
+    
+    observer.observe(document.querySelector('.project-stats'));
+    
+    // Initialize venobox lightbox
+    if (typeof $.fn.venobox !== 'undefined') {
+        $('.venobox').venobox({
+            numeratio: true,
+            infinigall: true
+        });
+    }
+    
+    // Add animation to project items on scroll
+    const projectObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry, index) => {
+            if (entry.isIntersecting) {
+                setTimeout(() => {
+                    entry.target.style.animation = `fadeInUp 0.6s ease ${index * 0.1}s forwards`;
+                }, 100);
+                projectObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.1 });
+    
+    projectItems.forEach(item => {
+        item.style.opacity = '0';
+        item.style.transform = 'translateY(30px)';
+        projectObserver.observe(item);
+    });
+    
+    // Add floating animation to scroll-to-top button
+    const scrollTopBtn = document.getElementById('scroll-to-top');
+    if (scrollTopBtn) {
+        scrollTopBtn.addEventListener('mouseenter', function() {
+            this.style.animation = 'pulse 0.5s ease-in-out';
+        });
+        
+        scrollTopBtn.addEventListener('mouseleave', function() {
+            this.style.animation = '';
+        });
+    }
+});
+
+console.log("Enhanced Projects page loaded successfully!");
+</script>
+
+</body>
+<!-- projects.html - Redesigned with Modern Graphics -->
+</html>

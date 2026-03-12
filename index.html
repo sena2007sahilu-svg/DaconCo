@@ -1,0 +1,1712 @@
+<!doctype html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang=""> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang=""> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang=""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+
+<!-- index.html  29 Nov 2019 03:27:29 GMT -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Daniel Alemayehu General Construction">
+<meta name="author" content="AlexaTheme">
+<title>Daniel Alemayehu General Construction</title>
+<link rel="shortcut icon" type="image/danilogo.png" href="img/danilogo.png">
+
+<!-- Font Awesome for language switcher icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- Animate.css for animations -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+<link rel="stylesheet" href="css/fontawesome.min.css">
+<link rel="stylesheet" href="css/themify-icons.css">
+<link rel="stylesheet" href="css/elegant-line-icons.css">
+<link rel="stylesheet" href="css/elegant-font-icons.css">
+<link rel="stylesheet" href="css/flaticon.css">
+<link rel="stylesheet" href="css/animate.min.css">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/slick.css">
+<link rel="stylesheet" href="css/slider.css">
+<link rel="stylesheet" href="css/odometer.min.css">
+<link rel="stylesheet" href="css/venobox/venobox.css">
+<link rel="stylesheet" href="css/owl.carousel.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script src="js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
+
+<style>
+/* ENHANCED LANGUAGE SWITCHER */
+.language-switcher {
+    position: fixed;
+    top: 120px;
+    right: 20px;
+    z-index: 99999;
+    background: #3498db;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    animation: bounceInRight 1s ease 0.5s both;
+}
+
+.language-switcher:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.language-switcher button {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 10px;
+    width: 100%;
+    transition: all 0.3s;
+    font-size: 15px;
+}
+
+.language-switcher button:hover {
+    background: #2980b9;
+    transform: scale(1.02);
+}
+
+.language-options {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    display: none;
+    overflow: hidden;
+    animation: slideDown 0.3s ease forwards;
+    max-height: 0;
+    opacity: 0;
+}
+
+.language-options.show {
+    display: block;
+    max-height: 200px;
+    opacity: 1;
+    animation: slideDown 0.4s ease forwards;
+}
+
+.language-option {
+    padding: 12px 20px;
+    cursor: pointer;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.language-option:last-child {
+    border-bottom: none;
+}
+
+.language-option:hover {
+    background: linear-gradient(90deg, #3498db, #2980b9);
+    color: white;
+    padding-left: 25px;
+    transform: translateX(5px);
+}
+
+.language-option i {
+    font-size: 18px;
+    width: 20px;
+    text-align: center;
+}
+
+/* Flag icons */
+.flag-icon {
+    width: 20px;
+    height: 15px;
+    display: inline-block;
+    background-size: cover;
+    border-radius: 2px;
+    margin-right: 8px;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .language-switcher {
+        top: 100px;
+        right: 10px;
+        width: 160px;
+    }
+    
+    .language-switcher button {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}
+
+/* Make sure text is visible when translated */
+[data-translate] {
+    transition: all 0.4s ease;
+}
+
+/* Animation keyframes */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+        max-height: 0;
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        max-height: 200px;
+    }
+}
+
+@keyframes bounceInRight {
+    from {
+        opacity: 0;
+        transform: translateX(300px);
+    }
+    60% {
+        opacity: 1;
+        transform: translateX(-20px);
+    }
+    80% {
+        transform: translateX(10px);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+/* Floating animation for elements */
+.floating-element {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Pulse animation */
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Enhanced hover effects */
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+/* Page loading animation */
+.page-loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.loader-content {
+    text-align: center;
+    color: white;
+}
+
+.loader-spinner {
+    width: 80px;
+    height: 80px;
+    border: 5px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+    border-top-color: white;
+    animation: spin 1s ease-in-out infinite;
+    margin: 0 auto 20px;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.loader-text {
+    font-size: 18px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    animation: fadeInOut 2s infinite;
+}
+
+@keyframes fadeInOut {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 1; }
+}
+</style>
+
+<!-- Styles for enhanced Announcements section -->
+<style>
+/* Enhanced Announcements Section */
+.testimonial-section {
+    position: relative;
+    background: linear-gradient(135deg, #f8fafc 0%, #eef2f6 100%);
+    overflow: hidden;
+}
+
+.testimonial-section .dots {
+    /* decorative element – kept unchanged */
+}
+
+.testimonial-section .section-heading h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.testimonial-section .section-heading h2 i {
+    margin-right: 10px;
+    color: #3498db;
+    font-size: 32px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.testimonial-section .section-heading h2:after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #3498db, #2c3e50);
+    border-radius: 2px;
+}
+
+.blog-wrap {
+    margin-top: 30px;
+}
+
+.blog-item {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-item:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 30px 45px rgba(0,0,0,0.1);
+}
+
+.blog-thumb {
+    position: relative;
+    overflow: hidden;
+    height: 240px;
+}
+
+.blog-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.blog-item:hover .blog-thumb img {
+    transform: scale(1.1);
+}
+
+.blog-thumb .category {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 2;
+    margin: 0;
+}
+
+.blog-thumb .category a {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+    display: inline-block;
+    transition: all 0.3s;
+}
+
+.blog-thumb .category a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+.blog-content {
+    padding: 25px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-content h3 {
+    margin: 0 0 15px;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.blog-content h3 a {
+    color: #2c3e50;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.blog-content h3 a:hover {
+    color: #3498db;
+}
+
+.blog-content p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 15px;
+    flex: 1;
+}
+
+.blog-content .read-more {
+    color: #3498db;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: gap 0.3s, color 0.3s;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.blog-content .read-more:after {
+    content: '→';
+    font-size: 18px;
+    transition: transform 0.3s;
+}
+
+.blog-content .read-more:hover {
+    color: #2c3e50;
+    gap: 12px;
+}
+
+.blog-content .read-more:hover:after {
+    transform: translateX(5px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .testimonial-section .section-heading h2 {
+        font-size: 28px;
+    }
+    .blog-thumb {
+        height: 200px;
+    }
+    .blog-content {
+        padding: 20px;
+    }
+    .blog-content h3 {
+        font-size: 20px;
+    }
+}
+</style>
+
+<!-- New styles for enhanced Projects section images -->
+<style>
+/* Projects Section - Enhanced Image Styles */
+.projects-section {
+    background: #f9f9f9;
+    padding: 80px 0;
+}
+
+.projects-section .section-heading span {
+    color: #3498db;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.projects-section .section-heading h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #2c3e50;
+    line-height: 1.3;
+}
+
+.project-item {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    transition: all 0.4s ease;
+    position: relative;
+    margin: 10px;
+}
+
+.project-item:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 30px 50px rgba(0,0,0,0.2);
+}
+
+/* Image container – handles the layout of images inside project item */
+.project-item {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Style each image */
+.project-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.5s ease, filter 0.5s ease;
+    border-radius: 0;
+    display: block;
+}
+
+/* If there are two images, we make them half height and stack */
+.project-item img:first-of-type {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.project-item img:last-of-type {
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+/* On hover, scale images slightly */
+.project-item:hover img {
+    transform: scale(1.05);
+    filter: brightness(0.9);
+}
+
+/* Overlay effect on hover – subtle gradient */
+.project-item .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.6) 100%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.project-item:hover .overlay {
+    opacity: 1;
+}
+
+/* View icon (expand) */
+.project-item .view-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.8);
+    width: 50px;
+    height: 50px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #3498db;
+    font-size: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    opacity: 0;
+    transition: all 0.4s ease;
+    z-index: 3;
+    text-decoration: none;
+}
+
+.project-item:hover .view-icon {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.project-item .view-icon:hover {
+    background: #3498db;
+    color: #fff;
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+/* Project content (category and title) */
+.project-item .projects-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    color: #fff;
+    z-index: 2;
+    transform: translateY(0);
+    transition: transform 0.4s ease;
+}
+
+.project-item:hover .projects-content {
+    transform: translateY(-5px);
+}
+
+.project-item .projects-content .category {
+    color: #ffd700;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    display: inline-block;
+}
+
+.project-item .projects-content h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.project-item .projects-content h3 a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.project-item .projects-content h3 a:hover {
+    color: #ffd700;
+}
+
+/* Carousel navigation buttons (if any) – style them nicely */
+.owl-nav {
+    margin-top: 30px;
+}
+
+.owl-nav button {
+    width: 50px;
+    height: 50px;
+    background: #fff !important;
+    border-radius: 50% !important;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    color: #3498db !important;
+    font-size: 20px !important;
+    transition: all 0.3s;
+    margin: 0 5px;
+}
+
+.owl-nav button:hover {
+    background: #3498db !important;
+    color: #fff !important;
+    transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .project-item img {
+        height: 150px;
+    }
+    .project-item .projects-content h3 {
+        font-size: 18px;
+    }
+}
+</style>
+</head>
+<body>
+<!-- Page Loader Animation -->
+<div class="page-loader" id="pageLoader">
+    <div class="loader-content">
+        <div class="loader-spinner"></div>
+        <div class="loader-text">DANIEL CONSTRUCTION</div>
+    </div>
+</div>
+
+<!--[if lt IE 8]>
+<p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
+<![endif]-->
+
+<div class="site-preloader-wrap">
+<div class="spinner"></div>
+</div>
+
+<!-- ENHANCED LANGUAGE SWITCHER WITH 3 LANGUAGES -->
+<div class="language-switcher floating-element" id="languageSwitcher">
+    <button id="langToggle">
+        <i class="fas fa-globe"></i>
+        <span id="currentLang">English</span>
+        <i class="fas fa-chevron-down" id="langArrow"></i>
+    </button>
+    <div class="language-options" id="langOptions">
+        <div class="language-option" data-lang="en">
+            <i class="fas fa-flag-usa"></i>
+            <span>English</span>
+        </div>
+        <div class="language-option" data-lang="am">
+            <i class="fas fa-flag"></i>
+            <span>አማርኛ</span>
+        </div>
+        <div class="language-option" data-lang="om">
+            <i class="fas fa-flag"></i>
+            <span>Afan Oromo</span>
+        </div>
+    </div>
+</div>
+
+<header class="header">
+<div class="primary-header">
+<div class="container">
+<div class="primary-header-inner">
+<div class="header-logo hover-lift">
+<a href="#"><img src="img/danilogo.png" alt="Daniel Alemayehu General Construction"></a>
+</div>
+<div class="header-menu-wrap">
+<ul class="dl-menu">
+<li><a href="index.html" data-translate="home">Home</a></li>
+<li><a href="about-us.html" data-translate="about">About Us</a></li>
+<li><a href="projectss.html" data-translate="services">Services</a></li>
+<li><a href="#" data-translate="pages">Pages</a>
+<ul>
+<li><a href="projects.html" data-translate="our_projects">Our Projects</a></li>
+<li><a href="project-single.html" data-translate="project_single">Project Single</a></li>
+<li><a href="team.html" data-translate="our_team">Our Team</a></li>
+<li><a href="index-1.html" data-translate="client_reviews">Client Reviews</a></li>
+</ul>
+</li>
+<li><a href="cont.html" data-translate="contact">Contact</a></li>
+</ul>
+</div>
+
+<div class="mobile-menu-icon">
+<div class="burger-menu">
+<div class="line-menu line-half first-line"></div>
+<div class="line-menu"></div>
+<div class="line-menu line-half last-line"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+
+<div id="main-slider" class="dl-slider">
+<div class="single-slide">
+<div class="bg-img kenburns-top-right" style="background-image: url(img/slider-1.jpg);"></div>
+<div class="overlay"></div>
+<div class="slider-content-wrap d-flex align-items-center text-left">
+<div class="container">
+<div class="slider-content">
+<div class="dl-caption medium"><div class="inner-layer"><div data-animation="fade-in-right" data-delay="1s" data-translate="residential">Residential</div></div></div>
+<div class="dl-caption big"><div class="inner-layer"><div data-animation="fade-in-left" data-delay="2s" data-translate="we_provide">We provide outstanding</div></div>
+</div>
+<div class="dl-caption big"><div class="inner-layer"><div data-animation="fade-in-left" data-delay="2.5s" data-translate="construction_services">construction services.</div></div></div>
+<div class="dl-caption small"><div class="inner-layer"><div data-animation="fade-in-left" data-delay="3s" data-translate="slider_description">We have provided complete remodeling and construction solutions for residential and commercial properties in cities.</div></div></div>
+<div class="dl-btn-group">
+<div class="inner-layer">
+<a href="#" class="dl-btn pulse" data-animation="fade-in-left" data-delay="3.5s" data-translate="view_more"> <i class="arrow_right"></i>View More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="single-slide">
+<div class="bg-img kenburns-top-right" style="background-image: url(img/slider-2.jpg);"></div>
+<div class="overlay"></div>
+<div class="slider-content-wrap d-flex align-items-center text-center">
+<div class="container">
+<div class="slider-content">
+<div class="dl-caption medium"><div class="inner-layer"><div data-animation="fade-in-top" data-delay="1s" data-translate="residential">Residential</div></div></div>
+<div class="dl-caption big"><div class="inner-layer"><div data-animation="fade-in-bottom" data-delay="2s" data-translate="we_are_professional">We are professional</div></div>
+</div>
+<div class="dl-caption big"><div class="inner-layer"><div data-animation="fade-in-bottom" data-delay="2.5s" data-translate="for_building">for building construction.</div></div></div>
+<div class="dl-caption small"><div class="inner-layer"><div data-animation="fade-in-bottom" data-delay="3s" data-translate="slider_description">We have provided complete remodeling and construction solutions for residential and commercial properties in cities.</div></div></div>
+<div class="dl-btn-group">
+<div class="inner-layer">
+<a href="#" class="dl-btn pulse" data-animation="fade-in-bottom" data-delay="3.5s" data-translate="view_more"><i class="arrow_right"></i>View More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="single-slide">
+<div class="bg-img kenburns-top-right" style="background-image: url(img/slider-3.jpg);"></div>
+<div class="overlay"></div>
+<div class="slider-content-wrap d-flex align-items-center text-right">
+<div class="container">
+<div class="slider-content">
+<div class="dl-caption medium"><div class="inner-layer"><div data-animation="fade-in-left" data-delay="1s" data-translate="residential">Residential</div></div></div>
+<div class="dl-caption big"><div class="inner-layer"><div data-animation="fade-in-right" data-delay="2s" data-translate="we_will_be_happy">We will be happy to take care</div></div>
+</div>
+<div class="dl-caption big"><div class="inner-layer"><div data-animation="fade-in-right" data-delay="2.5s" data-translate="of_your_construction">of your construction works.</div></div></div>
+<div class="dl-caption small"><div class="inner-layer"><div data-animation="fade-in-right" data-delay="3s" data-translate="slider_description">We have provided complete remodeling and construction solutions for residential and commercial properties in cities.</div></div></div>
+<div class="dl-btn-group">
+<div class="inner-layer">
+<a href="#" class="dl-btn pulse" data-animation="fade-in-right" data-delay="3.5s" data-translate="view_more"> <i class="arrow_right"></i>View More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<section class="about-section padding">
+<div class="container">
+<div class="row about-wrap">
+<div class="col-lg-6 sm-padding">
+<div class="about-content wow fadeInLeft hover-lift" data-wow-delay="0.2s">
+<h2 data-translate="about_title">We are the expert on this field better solution since 2021.</h2>
+<p data-translate="about_description">We are committed to building a sustainable future by fostering a collaborative spirit that creates exceptional experiences, balanced relationships, and community built environment. Building isn't just job. It's our passion. With every project we undertake, we set the bar high and provide the best industry.</p>
+<a href="#" class="default-btn pulse" data-translate="learn_more">Learn More</a>
+</div>
+</div>
+<div class="col-lg-6 sm-padding">
+<ul class="about-promo">
+<li class="about-promo-item wow fadeInUp hover-lift" data-wow-delay="0.1s">
+<i class="flaticon-factory floating-element"></i>
+<div>
+<h3 data-translate="professional_liability">Professional Liability</h3>
+<p data-translate="liability_desc">We stand by our work with professional guarantees</p>
+</div>
+</li>
+<li class="about-promo-item wow fadeInUp hover-lift" data-wow-delay="0.3s">
+<i class="flaticon-worker floating-element"></i>
+<div>
+<h3 data-translate="dedicated_clients">Dedicated To Our Clients</h3>
+<p data-translate="clients_desc">Your satisfaction is our top priority</p>
+</div>
+</li>
+<li class="about-promo-item wow fadeInUp hover-lift" data-wow-delay="0.5s">
+<i class="flaticon-gear floating-element"></i>
+<div>
+<h3 data-translate="outstanding_services">Outstanding Services</h3>
+<p data-translate="services_desc">Quality service delivery in every project</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="service-section bg-grey padding">
+<div class="dark-bg"></div>
+<div class="section-heading dark-background text-center mb-40 wow fadeInUp hover-lift" data-wow-delay="100ms">
+<span data-translate="services">Services</span>
+<h2 data-translate="services_title">Take the world's best services for you</h2>
+</div>
+<div class="container">
+<div class="row">
+<div class="col-lg-10 offset-lg-1">
+<div id="service-carousel" class="service-carousel box-shadow owl-carousel">
+<div class="service-item hover-lift">
+<div class="service-icon">
+<i class="flaticon-3d-printer floating-element"></i>
+</div>
+<h3 data-translate="general_building">General Building</h3>
+<p data-translate="general_desc">Complete building construction services</p>
+<a href="#" class="read-more" data-translate="read_more"></a>
+<div class="overlay-icon">
+<i class="flaticon-3d-printer"></i>
+</div>
+</div>
+<div class="service-item hover-lift">
+<div class="service-icon">
+<i class="flaticon-industrial-robot floating-element"></i>
+</div>
+<h3 data-translate="building_construction">Building Construction</h3>
+<p data-translate="construction_desc">Residential and commercial construction</p>
+<a href="#" class="read-more" data-translate="read_more"></a>
+<div class="overlay-icon">
+<i class="flaticon-industrial-robot"></i>
+</div>
+</div>
+<div class="service-item hover-lift">
+<div class="service-icon">
+<i class="flaticon-assembly-line floating-element"></i>
+</div>
+<h3 data-translate="refurbishments">Refurbishments</h3>
+<p data-translate="refurb_desc">Building renovation and modernization</p>
+<a href="#" class="read-more" data-translate="read_more"></a>
+<div class="overlay-icon">
+<i class="flaticon-assembly-line"></i>
+</div>
+</div>
+<div class="service-item hover-lift">
+<div class="service-icon">
+<i class="flaticon-conveyor floating-element"></i>
+</div>
+<h3 data-translate="building_renovation">Building Renovation</h3>
+<p data-translate="renovation_desc">Transforming old structures into new</p>
+<a href="#" class="read-more" data-translate="read_more"></a>
+<div class="overlay-icon">
+<i class="flaticon-conveyor"></i>
+</div>
+</div>
+<div class="service-item hover-lift">
+<div class="service-icon">
+<i class="flaticon-control-system floating-element"></i>
+</div>
+<h3 data-translate="architectural_plans">Architectural Plans</h3>
+<p data-translate="plans_desc">Design and architectural solutions</p>
+<a href="#" class="read-more" data-translate="read_more"></a>
+<div class="overlay-icon">
+<i class="flaticon-control-system"></i>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="work-pro-section padding">
+<div class="container">
+<div class="row">
+<div class="col-lg-3 col-sm-6 sm-padding">
+<div class="work-pro-item text-center hover-lift wow fadeInUp" data-wow-delay="0.1s">
+<span class="number">1</span>
+<div class="number-line"></div>
+<h3 data-translate="planning_research">Planning & Research</h3>
+<p data-translate="planning_desc">Thorough analysis and project planning</p>
+</div>
+</div>
+<div class="col-lg-3 col-sm-6 sm-padding">
+<div class="work-pro-item text-center hover-lift wow fadeInUp" data-wow-delay="0.2s">
+<span class="number">2</span>
+<div class="number-line"></div>
+<h3 data-translate="design_ideas">Design & Ideas</h3>
+<p data-translate="design_desc">Creative design concepts and solutions</p>
+</div>
+</div>
+<div class="col-lg-3 col-sm-6 sm-padding">
+<div class="work-pro-item text-center hover-lift wow fadeInUp" data-wow-delay="0.3s">
+<span class="number">3</span>
+<div class="number-line"></div>
+<h3 data-translate="specialized_projects">Specialized Projects</h3>
+<p data-translate="specialized_desc">Expert execution of complex projects</p>
+</div>
+</div>
+<div class="col-lg-3 col-sm-6 sm-padding">
+<div class="work-pro-item text-center hover-lift wow fadeInUp" data-wow-delay="0.4s">
+<span class="number">4</span>
+<h3 data-translate="final_outputs">Final Outputs</h3>
+<p data-translate="final_desc">Quality completion and handover</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- =============== ENHANCED PROJECTS SECTION with fantastic images =============== -->
+<section class="projects-section padding">
+<div class="container">
+<div class="row d-flex align-items-center">
+<div class="col-lg-8 col-md-6">
+<div class="section-heading mb-40 wow fadeInLeft">
+<span data-translate="projects">Projects</span>
+<h2 data-translate="projects_title">Discover the most fascinating projects for our clients</h2>
+</div>
+</div>
+<div class="col-lg-4 col-md-6 text-right">
+<a href="#" class="default-btn pulse wow fadeInRight" data-wow-delay="0.2s" data-translate="view_all">View All Projects</a>
+</div>
+</div>
+<div id="projects-carousel" class="projects-carousel box-shadow owl-carousel">
+<div class="project-item hover-lift">
+<img src="img/0011.jpg" alt="projects"><br><img src="img/0012.jpg" alt="projects">
+<div class="overlay"></div>
+<a href="img/0012.jpg" class="view-icon img-popup" data-gall="project"> <i class="fas fa-expand"></i></a>
+<div class="projects-content">
+<a href="#" class="category" data-translate="construction">Construction</a>
+<h3><a href="#" class="tittle" data-translate="adama_site">Adama Site</a></h3>
+</div>
+</div>
+<div class="project-item hover-lift">
+<img src="img/90.jpg" alt="projects"><br><img src="img/91.jpg" alt="projects">
+<div class="overlay"></div>
+<a href="img/90.jpg" class="view-icon img-popup" data-gall="project"> <i class="fas fa-expand"></i></a> 
+<div class="projects-content">
+<a href="#" class="category" data-translate="construction">Construction</a>
+<h3><a href="#" class="tittle" data-translate="adama_site">Adama Site</a></h3>
+</div>
+</div>
+<div class="project-item hover-lift">
+<img src="img/11.jpg" alt="projects"><br><img src="img/5.jpg" alt="projects">
+<div class="overlay"></div>
+<a href="img/1111.jpg" class="view-icon img-popup" data-gall="project"> <i class="fas fa-expand"></i></a>
+<div class="projects-content">
+<a href="#" class="category" data-translate="construction">Construction</a>
+<h3><a href="#" class="tittle" data-translate="adama_site">Adama Site</a></h3>
+</div>
+</div>
+<div class="project-item hover-lift">
+<img src="img/1111.jpg" alt="projects"><br><img src="img/5555.jpg" alt="projects">
+<div class="overlay"></div>
+<a href="img/1111.jpg" class="view-icon img-popup" data-gall="project"> <i class="fas fa-expand"></i></a>
+<div class="projects-content">
+<a href="#" class="category" data-translate="architecture">Architecture</a>
+<h3><a href="#" class="tittle" data-translate="site_adama">Site Adama</a></h3>
+</div>
+</div>
+<div class="project-item hover-lift">
+<img src="img/c.jpg" alt="projects">
+<div class="overlay"></div>
+<a href="img/c.jpg" class="view-icon img-popup" data-gall="project"> <i class="fas fa-expand"></i></a>
+<div class="projects-content">
+<a href="#" class="category" data-translate="design">Design</a>
+<h3><a href="#" class="tittle" data-translate="site_adama">Site Adama</a></h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- =============== END OF ENHANCED PROJECTS =============== -->
+
+<section class="counter-section padding">
+<div class="container">
+<div class="row counter-wrap">
+<div class="col-lg-3 col-sm-6 padding-15">
+<div class="counter-content wow fadeInUp hover-lift" data-wow-delay="100ms">
+</div>
+</div>
+<div class="col-lg-3 col-sm-6 padding-15">
+<div class="counter-content wow fadeInUp hover-lift" data-wow-delay="200ms">
+<div class="counter"><span class="odometer" data-count="20">00</span></div>
+<h4 data-translate="employees">Employees and Staffs</h4>
+</div>
+</div>
+<div class="col-lg-3 col-sm-6 padding-15">
+<div class="counter-content wow fadeInUp hover-lift" data-wow-delay="300ms">
+<div class="counter"><span class="odometer" data-count="6">00</span></div>
+<h4 data-translate="experience">Years of Experience</h4>
+</div>
+</div>
+<div class="col-lg-3 col-sm-6 padding-15">
+<div class="counter-content wow fadeInUp hover-lift" data-wow-delay="400ms">
+<div class="counter"><span class="odometer" data-count="3">00</span></div>
+<h4 data-translate="projects_completed">Projects Completed</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="content-section padding">
+<div class="container">
+<div class="row content-wrap">
+<div class="col-lg-6 sm-padding wow fadeInLeft hover-lift" data-wow-delay="100ms">
+<img class="box-shadow floating-element" src="img/y.jpg" alt="img">
+</div>
+<div class="col-lg-6 sm-padding">
+<div class="content-info wow fadeInRight hover-lift" data-wow-delay="300ms">
+<span data-translate="explore_features">Explore The Features</span>
+<h2 data-translate="work_with_us">WORK WITH US!</h2>
+<p data-translate="work_description">We are committed to building a sustainable future by fostering a collaborative spirit that creates exceptional experiences, balanced relationships, and community built environment. Building isn't just job. It's our passion. With every project we undertake, we set the bar high and provide the best industry.</p>
+<a href="#" class="default-btn pulse" data-translate="contact_us">Contact Us</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- =============== ENHANCED ANNOUNCEMENTS SECTION =============== -->
+<section class="testimonial-section bg-grey padding">
+<div class="dots"></div>
+<div class="container">
+<div class="section-heading text-center mb-40 wow fadeInUp hover-lift" data-wow-delay="100ms">
+<h2><i class="fas fa-bullhorn"></i> <span data-translate="announcements">Announcements</span></h2>
+</div>
+<div class="row blog-wrap">
+<div class="col-lg-4 col-sm-6 sm-padding">
+<div class="blog-item box-shadow hover-lift wow fadeInUp" data-wow-delay="0.1s">
+<div class="blog-thumb">
+<img src="img/c.jpg" alt="post">
+<span class="category"><a href="#" data-translate="interior">Interior</a></span>
+</div>
+<div class="blog-content">
+<h3><a href="#" data-translate="construction_company">Daniel Alemayehu General Construction</a></h3>
+<p data-translate="announcement_desc">Building first evolved out dynamics between needs means available building materials attendant skills.</p>
+<a href="#" class="read-more pulse" data-translate="read_more">Read More</a>
+</div>
+</div>
+</div>
+<div class="col-lg-4 col-sm-6 sm-padding">
+<div class="blog-item box-shadow hover-lift wow fadeInUp" data-wow-delay="0.2s">
+<div class="blog-thumb">
+<img src="img/n.jpg" alt="post">
+<span class="category"><a href="#" data-translate="architecture">Architecture</a></span>
+</div>
+<div class="blog-content">
+<h3><a href="#" data-translate="construction_company">Daniel Alemayehu General Construction</a></h3>
+<p data-translate="announcement_desc">Building first evolved out dynamics between needs means available building materials attendant skills.</p>
+<a href="#" class="read-more pulse" data-translate="read_more">Read More</a>
+</div>
+</div>
+</div>
+<div class="col-lg-4 col-sm-6 sm-padding">
+<div class="blog-item box-shadow hover-lift wow fadeInUp" data-wow-delay="0.3s">
+<div class="blog-thumb">
+<img src="img/y.jpg" alt="post">
+<span class="category"><a href="#" data-translate="design">Design</a></span>
+</div>
+<div class="blog-content">
+<h3><a href="#" data-translate="construction_company">Daniel Alemayehu General Construction</a></h3>
+<p data-translate="announcement_desc">Building first evolved out dynamics between needs means available building materials attendant skills.</p>
+<a href="#" class="read-more pulse" data-translate="read_more">Read More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- =============== END OF ENHANCED ANNOUNCEMENTS =============== -->
+
+<section class="widget-section padding">
+<div class="container">
+<div class="row">
+<div class="col-lg-3 col-sm-6 sm-padding">
+<div class="widget-content hover-lift">
+<a href="#"><img src="img/danilogo.png" alt="brand"></a>
+<p data-translate="footer_description">Building your own home is about desire, fantasy. But it's achievable anyone can do it.</p>
+</div>
+</div>
+<div class="col-lg-2 col-sm-6 sm-padding">
+<div class="widget-content hover-lift">
+<h4 data-translate="company">Company</h4>
+<ul class="widget-links">
+<li><a href="about-us.html" data-translate="about_us">About Us</a></li>
+<li><a href="projectss.html" data-translate="our_services">Our Services</a></li>
+<li><a href="index-1.html" data-translate="clients_reviews">Clients Reviews</a></li>
+<li><a href="cont.html" data-translate="contact_us">Contact Us</a></li>
+</ul>
+</div>
+</div>
+<div class="col-lg-3 col-sm-6 sm-padding">
+<div class="widget-content hover-lift">
+<h4 data-translate="headquarters">Headquarters</h4>
+<p data-translate="address">Ethiopia, Oromia, Adama, 2nd Floor AHY Hotel</p>
+<p>dacon836@gmail.com</p>
+<span>+251942413648</span>
+<span>+251913765360</span>
+</div>
+</div>
+<div class="col-lg-4 col-sm-6 sm-padding">
+<div class="widget-content hover-lift">
+<div class="social-links">
+<h4 data-translate="follow_us">Follow Us</h4>
+<a href="https://www.tiktok.com/@danigeneralconstruction" target="_blank" class="social-icon floating-element"><i class="fab fa-tiktok"></i></a>
+<a href="https://t.me/DACON48" target="_blank" class="social-icon floating-element"><i class="fab fa-telegram"></i></a>
+<a href="https://www.youtube.com/@danigeneralconstruction" target="_blank" class="social-icon floating-element"><i class="fab fa-youtube"></i></a>
+<a href="mailto:dacon836@gmail.com" class="social-icon floating-element"><i class="fas fa-envelope"></i></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="footer-section align-center">
+<div class="container">
+<p><a href="templateshub.net" data-translate="created_by">Created By Yabesra Mekonen</a></p>
+</div>
+</footer>
+
+<a data-scroll href="#header" id="scroll-to-top"><i class="arrow_carrot-up floating-element"></i></a>
+
+<script data-cfasync="false" src="../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+<script src="js/vendor/jquery-1.12.4.min.js"></script>
+<script src="js/vendor/bootstrap.min.js"></script>
+<script src="js/vendor/tether.min.js"></script>
+<script src="js/vendor/headroom.min.js"></script>
+<script src="js/vendor/owl.carousel.min.js"></script>
+<script src="js/vendor/smooth-scroll.min.js"></script>
+<script src="js/vendor/venobox.min.js"></script>
+<script src="js/vendor/jquery.ajaxchimp.min.js"></script>
+<script src="js/vendor/slick.min.js"></script>
+<script src="js/vendor/waypoints.min.js"></script>
+<script src="js/vendor/odometer.min.js"></script>
+<script src="js/vendor/wow.min.js"></script>
+<script src="js/main.js"></script>
+
+<!-- ENHANCED LANGUAGE SWITCHER SCRIPT WITH 3 LANGUAGES -->
+<script>
+// Complete Translations with Afan Oromo
+const translations = {
+    en: {
+        // Navigation
+        home: "Home",
+        about: "About Us",
+        services: "Services",
+        pages: "Pages",
+        our_projects: "Our Projects",
+        project_single: "Project Single",
+        our_team: "Our Team",
+        client_reviews: "Client Reviews",
+        contact: "Contact",
+        
+        // Slider
+        residential: "Residential",
+        we_provide: "We provide outstanding",
+        construction_services: "construction services",
+        we_are_professional: "We are professional",
+        for_building: "for building construction",
+        we_will_be_happy: "We will be happy to take care",
+        of_your_construction: "of your construction works",
+        slider_description: "We have provided complete remodeling and construction solutions for residential and commercial properties in cities.",
+        view_more: "View More",
+        
+        // About Section
+        about_title: "We are the expert on this field better solution since 2021.",
+        about_description: "We are committed to building a sustainable future by fostering a collaborative spirit that creates exceptional experiences, balanced relationships, and community built environment. Building isn't just job. It's our passion. With every project we undertake, we set the bar high and provide the best industry.",
+        learn_more: "Learn More",
+        professional_liability: "Professional Liability",
+        liability_desc: "We stand by our work with professional guarantees",
+        dedicated_clients: "Dedicated To Our Clients",
+        clients_desc: "Your satisfaction is our top priority",
+        outstanding_services: "Outstanding Services",
+        services_desc: "Quality service delivery in every project",
+        
+        // Services
+        services_title: "Take the world's best services for you",
+        general_building: "General Building",
+        general_desc: "Complete building construction services",
+        building_construction: "Building Construction",
+        construction_desc: "Residential and commercial construction",
+        refurbishments: "Refurbishments",
+        refurb_desc: "Building renovation and modernization",
+        building_renovation: "Building Renovation",
+        renovation_desc: "Transforming old structures into new",
+        architectural_plans: "Architectural Plans",
+        plans_desc: "Design and architectural solutions",
+        read_more: "Read More",
+        
+        // Work Process
+        planning_research: "Planning",
+        planning_desc: "Thorough analysis and project planning",
+        design_ideas: "Design & Ideas",
+        design_desc: "Creative design concepts and solutions",
+        specialized_projects: "Specialized Projects",
+        specialized_desc: "Expert execution of complex projects",
+        final_outputs: "Final Outputs",
+        final_desc: "Quality completion and handover",
+        
+        // Projects
+        projects: "Projects",
+        projects_title: "Discover the most fascinating projects for our clients",
+        view_all: "View All Projects",
+        construction: "Construction",
+        architecture: "Architecture",
+        design: "Design",
+        adama_site: "Adama Site",
+        site_adama: "Site Adama",
+        
+        // Counter
+        employees: "Employees and Staffs",
+        experience: "Years of Experience",
+        projects_completed: "Projects Completed",
+        
+        // Content Section
+        explore_features: "Explore The Features",
+        work_with_us: "WORK WITH US!",
+        work_description: "We are committed to building a sustainable future by fostering a collaborative spirit that creates exceptional experiences, balanced relationships, and community built environment. Building isn't just job. It's our passion. With every project we undertake, we set the bar high and provide the best industry.",
+        contact_us: "Contact Us",
+        
+        // Announcements
+        announcements: "Announcements",
+        interior: "Interior",
+        construction_company: "Daniel Alemayehu General Construction",
+        announcement_desc: "Building first evolved out dynamics between needs means available building materials attendant skills.",
+        
+        // Footer
+        footer_description: "Building your own home is about desire, fantasy. But it's achievable anyone can do it.",
+        company: "Company",
+        about_us: "About Us",
+        our_services: "Our Services",
+        clients_reviews: "Clients Reviews",
+        contact_us: "Contact Us",
+        headquarters: "Headquarters",
+        address: "Ethiopia, Oromia, Adama, 2nd Floor AHY Hotel",
+        follow_us: "Follow Us",
+        created_by: "Created By Yabesra Mekonen"
+    },
+    am: {
+        // Navigation
+        home: "መነሻ",
+        about: "ስለ እኛ",
+        services: "አገልግሎቶች",
+        pages: "ገጾች",
+        our_projects: "ፕሮጀክቶቻችን",
+        project_single: "ፕሮጀክት ዝርዝር",
+        our_team: "ቡድናችን",
+        client_reviews: "የደንበኞች አስተያየት",
+        contact: "አግኙን",
+        
+        // Slider
+        residential: "ሪዚዴንሻል",
+        we_provide: "የላቀን የግንባታ አገልግሎቶች እናቀርባለን",
+        construction_services: "እናቀርባለን",
+        we_are_professional: "በግንባታ የተሰማራን",
+        for_building: "ሙያተኞች ነን",
+        we_will_be_happy: "ለግንባታ ሥራዎት እንረዳለን",
+        of_your_construction: "በደስታ",
+        slider_description: "ለከተማዎች የመኖሪያ እና የንግድ ንብረቶች ሙሉ የግንባታ እና የማደስ መፍትሄዎችን አቅርበናል።",
+        view_more: "ተጨማሪ ይመልከቱ",
+        
+        // About Section
+        about_title: "ከ2021 ጀምሮ በዚህ መስክ ባለሙያ ሆነን የምንሰራ ነን።",
+        about_description: "ልዩ ተሞክሮዎችን፣ ሚዛናዊ ግንኙነቶችን እና የማህበረሰብ ግንባታ አካባቢን የሚፈጥር የጋራ መንፈስ በማበረታታት ዘላቂ ህይወትን ለመገንባት ቁርጠኞች ነን። ግንባታ በቀላሉ ሥራ አይደለም። ይህ የእኛ ዕልባት ነው። እኛ የምንወስደው እያንዳንዱ ፕሮጀክት ከፍተኛ ደረጃዎችን እናስቀምጣለን እና ከፍተኛ የሆነ ጥራት እናቀርባለን።",
+        learn_more: "ተጨማሪ ይማሩ",
+        professional_liability: "ሙያዊ ኃላፊነት",
+        liability_desc: "ሥራችንን በሙያዊ ኃላፊነት እንደጋራ እናቀርባለን",
+        dedicated_clients: "ለደንበኞቻችን የተሰጥተን",
+        clients_desc: "ደንበኞቻችን መደሰት ዋነኛ ቅድሚያችን ነው",
+        outstanding_services: "የላቀ አገልግሎት",
+        services_desc: "በእያንዳንዱ ፕሮጀክት ጥራት ያለው አገልግሎት",
+        
+        // Services
+        services_title: "ለእርስዎ የምርጥ አገልግሎቶችን ይውሰዱ",
+        general_building: "አጠቃላይ ግንባታ",
+        general_desc: "ሙሉ የሆነ የግንባታ አገልግሎቶች",
+        building_construction: "ህንፃ ግንባታ ",
+        construction_desc: "የመኖሪያ እና የንግድ ግንባታ",
+        refurbishments: "ማደስ እና ዘመናዊ ማድረግ",
+        refurb_desc: "ግንባታዎችን ማደስ እና ዘመናዊ ማድረግ",
+        building_renovation: "ግንባታ ማደስ",
+        renovation_desc: "የድሮ ግንባታዎችን ወደ አዲስ መልክ መቀየር",
+        architectural_plans: "ሥነ ህንፃ እቅዶች",
+        plans_desc: "ዲዛይን እና ስነ-ህንፃ መፍትሄዎች",
+        read_more: "ተጨማሪ ያንብቡ",
+        
+        // Work Process
+        planning_research: "እቅድ ",
+        planning_desc: "ሙሉ ትንታኔ እና ፕሮጀክት እቅድ",
+        design_ideas: "ዲዛይን እና ሀሳቦች",
+        design_desc: "አመለካከት ያላቸው ዲዛይን ፅንሰ-ሀሳቦች እና መፍትሄዎች",
+        specialized_projects: "ልዩ ፕሮጀክቶች",
+        specialized_desc: "ውስብስብ ፕሮጀክቶችን በሙያ ማስፈፀም",
+        final_outputs: "የመጨረሻ ውጤቶች",
+        final_desc: "ጥራት ያለው ማጠናቀቅ እና ማስረከብ",
+        
+        // Projects
+        projects: "ፕሮጀክቶች",
+        projects_title: "ለደንበኞቻችን በጣም አስደሳች የሆኑትን ፕሮጀክቶች ይመልከቱ",
+        view_all: "ሁሉንም ፕሮጀክቶች ይመልከቱ",
+        construction: "ግንባታ",
+        architecture: "ስነ-ህንፃ",
+        design: "ዲዛይን",
+        adama_site: "አዳማ ሳይት",
+        site_adama: "ሳይት አዳማ",
+        
+        // Counter
+        employees: "ሰራተኞች",
+        experience: "የሙያ ተሞክሮ ዓመታት",
+        projects_completed: "የተጠናቀቁ ፕሮጀክቶች",
+        
+        // Content Section
+        explore_features: "ባህሪያቶቹን ያስሱ",
+        work_with_us: "ከእኛ ጋራ ይስሩ!",
+        work_description: "ልዩ ተሞክሮዎችን፣ ሚዛናዊ ግንኙነቶችን እና የማህበረሰብ ግንባታ አካባቢን የሚፈጥር የጋራ መንፈስ በማበረታታት ዘላቂ ህይወትን ለመገንባት ቁርጠኞች ነን። ግንባታ በቀላሉ ሥራ አይደለም። ይህ የእኛ ዕልባት ነው።",
+        contact_us: "አግኙን",
+        
+        // Announcements
+        announcements: "ማስታወቂያዎች",
+        interior: "ውስጥ",
+        construction_company: "ዳንኤል አለማየሁ አጠቃላይ ግንባታ",
+        announcement_desc: "ግንባታ በመጀመሪያ በሚፈለገው እና በሚገኝ የግንባታ ቁሳቁሶች መካከል ከሚገኘው ጥረት የተገኘ ነው።",
+        
+        // Footer
+        footer_description: "የራስዎን ቤት መገንባት የሚፈልጉትን ነገር እና ፈቃድ ማሟላት ነው። ነገር ግን ማንም ሰው ሊያደርገው ይችላል።",
+        company: "ኩባንያ",
+        about_us: "ስለ እኛ",
+        our_services: "አገልግሎቶቻችን",
+        clients_reviews: "የደንበኞች አስተያየቶች",
+        contact_us: "አግኙን",
+        headquarters: "ዋና መሥሪያ ቤት",
+        address: "ኢትዮጵያ፣ ኦሮሚያ፣ አዳማ፣ 2ኛ ፎቅ AHY ሆቴል",
+        follow_us: "ተከተሉን",
+        created_by: "የተሰራው በያበስራ መኮንን"
+    },
+    om: {
+        // Navigation - Afan Oromo
+        home: "Mana",
+        about: "Waa'ee Keenya",
+        services: "Tajaajiloota",
+        pages: "Fuulli",
+        our_projects: "Pirootiizeetiin Keenya",
+        project_single: "Pirootiizeetii Tokkoffaa",
+        our_team: "Gareen Keenya",
+        client_reviews: "Murtii Warra Tajaajila Fudhatan",
+        contact: "Nu Qunnamaa",
+        
+        // Slider - Afan Oromo
+        residential: "Mana Jireenyaa",
+        we_provide: "Tajaajila gaggaarii kan fayyadamu dha",
+        construction_services: "tajaajila ijaarsaa",
+        we_are_professional: "Piropheeshinalli dha",
+        for_building: "ijaarsa manaa",
+        we_will_be_happy: "Gammachiifna",
+        of_your_construction: "hojii ijaarsaa kee irratti",
+        slider_description: "Tajaajila guutuu kan ijaarsaa fi daddaffii manoota jireenyaa fi daldalaa magaalaa irratti kennineerra.",
+        view_more: "Dabalataan ilaali",
+        
+        // About Section - Afan Oromo
+        about_title: "Piropheeshinalli akka ta'ee 2021 irraa eegalee furmaata gaggaarii kennina.",
+        about_description: "Jireenya dheerinaa ijaaruuf walii galaan hawaasaa kan yeroo dheeraaf tasgabbaa'aa ta'e ijaaruuf yaada waliigalaa dabarsina. Ijaarsa hojii qofa miti. Yaada keenya. Pirootiizeetiin hundaan karaa irra ooleerra fi piroodhakshinii gaggaarii kennina.",
+        learn_more: "Baradhaa dabalataan",
+        professional_liability: "Dandeettii Piropheeshinaalaa",
+        liability_desc: "Hojii keenya piropheeshinaalummaan kabajna",
+        dedicated_clients: "Warra Tajaajila Fudhatan Irratti Xiyyeffanna",
+        clients_desc: "Gammachuu kee iddoo jalqabaa keenya",
+        outstanding_services: "Tajaajila Gaggaarii",
+        services_desc: "Tajaajila gaggaarii pirootiizeetii hunda keessatti",
+        
+        // Services - Afan Oromo
+        services_title: "Tajaajila addunyaa gaggaarii kan fudhattu ta'aa",
+        general_building: "Ijaarsa Waliigalaa",
+        general_desc: "Tajaajila ijaarsa manaa guutuu",
+        building_construction: "Ijaarsa Manaa",
+        construction_desc: "Ijaarsa manoota jireenyaa fi daldalaa",
+        refurbishments: "Deebii Ijaarsaa",
+        refurb_desc: "Ijaarsa manaa deebisuu fi ammayyaafachuu",
+        building_renovation: "Ijaarsa Manaa Deebisuu",
+        renovation_desc: "Ijaarsa durii gara haaraatti jijjiiruu",
+        architectural_plans: "Kaartaa Ijaarsaa",
+        plans_desc: "Kaartaa fi furmaata ijaarsaa",
+        read_more: "Dabalataan dubbisi",
+        
+        // Work Process - Afan Oromo
+        planning_research: "Karoorfi Qorannoo",
+        planning_desc: "Qorannoo guutuu fi karoora pirootiizeetii",
+        design_ideas: "Kaartaa fi Yaadota",
+        design_desc: "Yaada kaartaa fi furmaata",
+        specialized_projects: "Pirootiizeetii Addaa",
+        specialized_desc: "Pirootiizeetii ulfaataan raawwachuu piropheeshinaalaa",
+        final_outputs: "Bu'aa Dhuma",
+        final_desc: "Xumura gaggaarii fi kennuu",
+        
+        // Projects - Afan Oromo
+        projects: "Pirootiizeetii",
+        projects_title: "Pirootiizeetii nama gammachisu kan warra tajaajila fudhatan ilaali",
+        view_all: "Pirootiizeetii Hunda Ilaali",
+        construction: "Ijaarsa",
+        architecture: "Kaartaa Manaa",
+        design: "Kaartaa",
+        adama_site: "Saayitti Adaamaa",
+        site_adama: "Saayitti Adaamaa",
+        
+        // Counter - Afan Oromo
+        employees: "Hojjettoota fi Hojjettoota",
+        experience: "Waggaa Piropheeshinaalaa",
+        projects_completed: "Pirootiizeetii Xumurame",
+        
+        // Content Section - Afan Oromo
+        explore_features: "Fe'icha Ilali",
+        work_with_us: "NU WALIIN HOJJADHAA!",
+        work_description: "Jireenya dheerinaa ijaaruuf walii galaan hawaasaa kan yeroo dheeraaf tasgabbaa'aa ta'e ijaaruuf yaada waliigalaa dabarsina. Ijaarsa hojii qofa miti. Yaada keenya. Pirootiizeetiin hundaan karaa irra ooleerra.",
+        contact_us: "Nu Qunnamaa",
+        
+        // Announcements - Afan Oromo
+        announcements: "Beeksisa",
+        interior: "Keessa",
+        construction_company: "Daniel Alemayehu General Construction",
+        announcement_desc: "Ijaarsa jalqaba irraa bu'aa dandeettii ijaarsaa fi meeshaa ijaarsaa irratti hundaa'e.",
+        
+        // Footer - Afan Oromo
+        footer_description: "Mana kee ijaarsu fedhii, yaada dhuunfaa dha. Hunda ta'uu danda'a namni hundi hojjachuu danda'a.",
+        company: "Kampaanii",
+        about_us: "Waa'ee Keenya",
+        our_services: "Tajaajiloota Keenya",
+        clients_reviews: "Murtii Warra Tajaajila Fudhatan",
+        contact_us: "Nu Qunnamaa",
+        headquarters: "Mootummaa Guddaa",
+        address: "Itoophiyaa, Oromiyaa, Adaamaa, Floor 2ffaa Hoteela AHY",
+        follow_us: "Nu Hordofaa",
+        created_by: "Kan Ijaarsan Yabesra Mekonen"
+    }
+};
+
+// Wait for DOM to load
+document.addEventListener('DOMContentLoaded', function() {
+    console.log("Home page language switcher loaded!");
+    
+    // Hide page loader with animation
+    setTimeout(() => {
+        const pageLoader = document.getElementById('pageLoader');
+        if (pageLoader) {
+            pageLoader.style.opacity = '0';
+            pageLoader.style.visibility = 'hidden';
+            setTimeout(() => {
+                pageLoader.style.display = 'none';
+            }, 500);
+        }
+        
+        // Hide default preloader
+        const defaultPreloader = document.querySelector('.site-preloader-wrap');
+        if (defaultPreloader) {
+            defaultPreloader.style.display = 'none';
+        }
+    }, 1500);
+    
+    // Get elements
+    const langToggle = document.getElementById('langToggle');
+    const langOptions = document.getElementById('langOptions');
+    const langArrow = document.getElementById('langArrow');
+    const currentLang = document.getElementById('currentLang');
+    const langOptionButtons = document.querySelectorAll('.language-option');
+    
+    // Check saved language from localStorage
+    let savedLang = localStorage.getItem('siteLanguage') || 'en';
+    
+    // Apply saved language
+    applyLanguage(savedLang);
+    
+    // Toggle language dropdown with animation
+    langToggle.addEventListener('click', function(e) {
+        e.stopPropagation();
+        langOptions.classList.toggle('show');
+        langArrow.classList.toggle('fa-chevron-down');
+        langArrow.classList.toggle('fa-chevron-up');
+        
+        // Add bounce effect
+        this.style.transform = 'scale(0.95)';
+        setTimeout(() => {
+            this.style.transform = 'scale(1)';
+        }, 150);
+    });
+    
+    // Close dropdown when clicking outside
+    document.addEventListener('click', function(e) {
+        if (!languageSwitcher.contains(e.target)) {
+            langOptions.classList.remove('show');
+            langArrow.classList.remove('fa-chevron-up');
+            langArrow.classList.add('fa-chevron-down');
+        }
+    });
+    
+    // Language selection with animation
+    langOptionButtons.forEach(button => {
+        button.addEventListener('click', function(e) {
+            e.stopPropagation();
+            const lang = this.getAttribute('data-lang');
+            
+            // Add click animation
+            this.style.background = '#2c3e50';
+            this.style.color = 'white';
+            setTimeout(() => {
+                this.style.background = '';
+                this.style.color = '';
+            }, 300);
+            
+            applyLanguage(lang);
+            langOptions.classList.remove('show');
+            langArrow.classList.remove('fa-chevron-up');
+            langArrow.classList.add('fa-chevron-down');
+            
+            // Show language change notification
+            showLanguageNotification(lang);
+        });
+    });
+    
+    // Function to apply language
+    function applyLanguage(lang) {
+        console.log('Applying language:', lang);
+        
+        // Save to localStorage
+        localStorage.setItem('siteLanguage', lang);
+        
+        // Update button text
+        currentLang.textContent = lang === 'en' ? 'English' : 
+                                 lang === 'am' ? 'አማርኛ' : 
+                                 'Afan Oromo';
+        
+        // Update HTML lang attribute
+        document.documentElement.lang = lang;
+        
+        // Update page title and meta description
+        if (lang === 'am') {
+            document.title = 'ዳንኤል አለማየሁ ጂንራል ኮንስትራክሽን';
+            document.querySelector('meta[name="description"]').setAttribute('content', 'ዳንኤል አለማየሁ ጂንራል ኮንስትራክሽን');
+        } else if (lang === 'om') {
+            document.title = 'Daniel Alemayehu General Construction - Afan Oromo';
+            document.querySelector('meta[name="description"]').setAttribute('content', 'Daniel Alemayehu General Construction Afan Oromo');
+        } else {
+            document.title = 'Daniel Alemayehu General Construction';
+            document.querySelector('meta[name="description"]').setAttribute('content', 'Daniel Alemayehu General Construction');
+        }
+        
+        // Update all translatable elements
+        let translatedCount = 0;
+        document.querySelectorAll('[data-translate]').forEach(element => {
+            const key = element.getAttribute('data-translate');
+            if (translations[lang] && translations[lang][key]) {
+                element.textContent = translations[lang][key];
+                translatedCount++;
+                
+                // Add fade animation to translated elements
+                element.style.opacity = '0';
+                element.style.transform = 'translateY(10px)';
+                setTimeout(() => {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                    element.style.transition = 'all 0.5s ease';
+                }, 50);
+            }
+        });
+        
+        console.log('Translated elements:', translatedCount);
+    }
+    
+    // Function to show language change notification
+    function showLanguageNotification(lang) {
+        const messages = {
+            en: 'Language changed to English',
+            am: 'ቋንቋ ወደ አማርኛ ተቀይሯል',
+            om: 'Afaan Afaan Oromootti jijjirame'
+        };
+        
+        // Create notification element
+        const notification = document.createElement('div');
+        notification.className = 'language-notification';
+        notification.textContent = messages[lang];
+        notification.style.cssText = `
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            z-index: 999999;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.5s ease;
+            font-weight: 500;
+        `;
+        
+        document.body.appendChild(notification);
+        
+        // Animate in
+        setTimeout(() => {
+            notification.style.opacity = '1';
+            notification.style.transform = 'translateY(0)';
+        }, 10);
+        
+        // Remove after 3 seconds
+        setTimeout(() => {
+            notification.style.opacity = '0';
+            notification.style.transform = 'translateY(20px)';
+            setTimeout(() => {
+                if (notification.parentNode) {
+                    document.body.removeChild(notification);
+                }
+            }, 500);
+        }, 3000);
+    }
+    
+    // Initialize animations
+    if (typeof WOW !== 'undefined') {
+        new WOW({
+            boxClass: 'wow',
+            animateClass: 'animated',
+            offset: 100,
+            mobile: true,
+            live: true
+        }).init();
+    }
+    
+    // Add hover effects to floating elements
+    const floatingElements = document.querySelectorAll('.floating-element');
+    floatingElements.forEach(el => {
+        el.addEventListener('mouseenter', function() {
+            this.style.animationPlayState = 'paused';
+        });
+        
+        el.addEventListener('mouseleave', function() {
+            this.style.animationPlayState = 'running';
+        });
+    });
+    
+    // Add scroll animation to language switcher
+    window.addEventListener('scroll', function() {
+        const languageSwitcher = document.getElementById('languageSwitcher');
+        if (window.scrollY > 100) {
+            languageSwitcher.style.top = '80px';
+        } else {
+            languageSwitcher.style.top = '120px';
+        }
+    });
+});
+
+// Add floating animation to scroll-to-top button
+document.addEventListener('DOMContentLoaded', function() {
+    const scrollTopBtn = document.getElementById('scroll-to-top');
+    if (scrollTopBtn) {
+        scrollTopBtn.addEventListener('mouseenter', function() {
+            this.style.animation = 'pulse 0.5s ease-in-out';
+        });
+        
+        scrollTopBtn.addEventListener('mouseleave', function() {
+            this.style.animation = '';
+        });
+    }
+});
+
+// Initialize image lightbox if needed
+function initLightbox() {
+    $('.img-popup').venobox({
+        numeratio: true,
+        infinigall: true
+    });
+}
+
+// Debug: Check if script is loading
+console.log("Home page language switcher script loaded successfully!");
+</script>
+
+</body>
+<!-- index.html  29 Nov 2019 03:30:38 GMT -->
+</html>
